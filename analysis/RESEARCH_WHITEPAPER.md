@@ -33,7 +33,7 @@ This study quantifies the influence of political social media influencers on pub
 ### 2.2 Sentiment Analysis
 
 **Tool:** VADER (Valence Aware Dictionary and sEntiment Reasoner)  
-**Enhancement:** Custom Nigerian political lexicon integrated into VADER's scoring system
+**Enhancement:** Nigerian Pidgin English dictionary for context understanding
 
 **Sentiment Classification:**
 - Positive: compound score ≥ 0.05
@@ -161,7 +161,7 @@ Academic Report Generation (JSON)
 
 **Input Files:**
 - `complete_election_data_cleaned.json` - Cleaned nested data structure
-- `naija_lexicon.json` - Nigerian political sentiment lexicon
+- `naija_lexicon.json` - Nigerian Pidgin English dictionary
 
 **Processing Script:**
 - `analyze_sentiment.py` - Main analysis pipeline

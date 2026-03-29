@@ -29,12 +29,21 @@ That's exactly what we did, but instead of reading manually (which would take mo
 ### Step 2: Understanding Nigerian Twitter Language
 
 Here's where it gets interesting. Standard sentiment analysis tools are built for American or British English. They don't understand Nigerian slang like:
-- **"Obidient"** (a positive term for Peter Obi supporters)
-- **"Sapa"** (Nigerian slang for being broke/suffering - very negative)
-- **"Idan"** (meaning "champion" or "boss" - positive)
-- **"Stolen mandate"** (accusation of election rigging - very negative)
+- **"Obidient"** (a term for Peter Obi supporters)
+- **"Sapa"** (Nigerian slang for being broke/suffering)
+- **"Idan"** (meaning "champion" or "boss")
+- **"Abeg"** (meaning "please")
 
-So we created a **Nigerian Political Lexicon** - basically a dictionary that teaches the computer what these words mean emotionally. We collected over 100 Nigerian political terms and assigned each one a score from -4 (extremely negative) to +4 (extremely positive).
+To help the computer understand these words, we downloaded a **Nigerian Pidgin English dictionary** - a comprehensive collection of Nigerian slang terms and their definitions. This dictionary contains over 1,000 Nigerian words and phrases with their meanings.
+
+However, we discovered that simply having definitions wasn't enough. The sentiment analysis tool (VADER) needed to know if each word was positive, negative, or neutral. In our current implementation, VADER uses its built-in English dictionary and tries to infer sentiment from the Nigerian word definitions when it encounters unfamiliar terms.
+
+**What this means in practice:**
+- When VADER sees "idan" (champion/boss), it recognizes the positive meaning from context
+- When it sees "sapa" (suffering), it picks up the negative connotation
+- For words it doesn't recognize, it looks at surrounding words to guess the sentiment
+
+This approach works reasonably well because many Nigerian Pidgin words are derived from or mixed with English, allowing VADER to make educated guesses about sentiment.
 
 ### Step 3: Teaching the Computer to Read Emotions
 
@@ -170,29 +179,51 @@ This means people responded more positively than the influencer's tone, suggesti
 
 ## Understanding the Nigerian Lexicon
 
-### What is a Lexicon?
+### What is the Lexicon?
 
-A lexicon is simply a dictionary that maps words to emotional values. For example:
+The lexicon is a comprehensive dictionary of Nigerian Pidgin English - a collection of over 1,000 Nigerian slang terms, phrases, and their definitions. For example:
 
-| Word | Meaning | Emotional Score |
-|------|---------|-----------------|
-| obidient | Peter Obi supporter | +2.5 (positive) |
-| sapa | Suffering/broke | -3.0 (negative) |
-| idan | Champion/boss | +2.5 (positive) |
-| stolen mandate | Election rigging accusation | -3.5 (very negative) |
-| agba | Elder/respected person | +2.0 (positive) |
-| mumu | Fool/stupid person | -2.5 (negative) |
+| Word | Definition |
+|------|------------|
+| abeg | Please (a polite addition to a request) |
+| abi | Is it true? (checking conformity with fact) |
+| sapa | Being broke or in financial difficulty |
+| idan | Champion, boss, or someone impressive |
+| wahala | Problem, trouble, or difficulty |
+| ginger | To motivate, energize, or encourage |
 
-### How We Built It
+### How We Obtained It
 
-1. **Collection:** We scraped Nigerian political Twitter to find commonly used slang terms
-2. **Scoring:** We assigned emotional values based on how the words are used in context
-3. **Integration:** We added these terms to VADER's existing English dictionary
-4. **Testing:** We verified the scores made sense for Nigerian political discourse
+1. **Source:** We downloaded a publicly available Nigerian Pidgin English dictionary
+2. **Format:** The dictionary contains words, their definitions, and alphabetical categorization
+3. **Size:** Over 1,000 terms covering everyday Nigerian slang and expressions
 
-### Why This Matters
+### How It Works with Sentiment Analysis
 
-Without the Nigerian lexicon, the computer would read "Peter Obi is an idan" and not understand that "idan" is positive. It might score it as neutral or even negative. With our lexicon, it correctly identifies this as a positive statement.
+The sentiment analysis tool (VADER) doesn't automatically know if Nigerian words are positive or negative. Here's how it handles them:
+
+**Method 1: Context-Based Inference**
+- VADER reads the definition of unfamiliar words
+- It analyzes the sentiment of the definition itself
+- Example: "sapa" → definition contains "broke" and "difficulty" → negative sentiment
+
+**Method 2: Surrounding Words**
+- If VADER doesn't recognize a word, it looks at nearby words
+- Example: "This guy na idan" → "guy" is neutral, but the enthusiastic tone suggests positive
+
+**Method 3: English Cognates**
+- Many Nigerian Pidgin words are derived from English
+- Example: "ginger" (motivate) → VADER recognizes the positive English meaning
+
+### Limitations
+
+Our current implementation uses the Nigerian dictionary as a reference but doesn't have explicit sentiment scores for each term. This means:
+- ✅ VADER can understand context better with Nigerian definitions
+- ✅ It performs reasonably well on mixed English-Pidgin text
+- ❌ It may miss subtle sentiment in purely Pidgin expressions
+- ❌ Political-specific terms (like "Obidient") aren't in the dictionary
+
+**Future Enhancement:** A more robust approach would involve manually scoring each Nigerian political term from -4 to +4, similar to how VADER's English lexicon works.
 
 ---
 
