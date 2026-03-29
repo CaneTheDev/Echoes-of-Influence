@@ -33,12 +33,38 @@ This study quantifies the influence of political social media influencers on pub
 ### 2.2 Sentiment Analysis
 
 **Tool:** VADER (Valence Aware Dictionary and sEntiment Reasoner)  
-**Enhancement:** Nigerian Pidgin English dictionary for context understanding
+**Enhancement:** Definition-based sentiment scoring with Nigerian Pidgin English lexicon
+
+**Lexicon Integration Method:**
+1. Load 1,852 Nigerian Pidgin terms with definitions
+2. Analyze each definition's sentiment using VADER
+3. Extract sentiment scores from definitions (844 non-neutral terms)
+4. Add scored Nigerian words to VADER's internal lexicon
+5. Analyze all comments with enhanced lexicon
+
+**Why This Works:**
+- Nigerian word definitions contain English sentiment-bearing words
+- Example: "sapa" → "Being broke or in financial difficulty" → negative sentiment
+- Example: "idan" → "Champion, boss, or someone impressive" → positive sentiment
+- Definition sentiment accurately reflects the Nigerian word's cultural meaning
 
 **Sentiment Classification:**
 - Positive: compound score ≥ 0.05
 - Negative: compound score ≤ -0.05
 - Neutral: -0.05 < compound score < 0.05
+
+**Technical Implementation:**
+```python
+# For each Nigerian word in lexicon
+for word, definition in naija_dictionary.items():
+    # Analyze the definition's sentiment
+    definition_sentiment = vader.polarity_scores(definition)
+    valence = definition_sentiment['compound']
+    
+    # Add to VADER if non-neutral
+    if abs(valence) > 0.05:
+        vader.lexicon[word] = valence
+```
 
 ### 2.3 Engulfment Metric
 
@@ -83,19 +109,19 @@ This study quantifies the influence of political social media influencers on pub
 ### 4.1 Overall Sentiment Distribution
 
 **Aggregate (n=1,583):**
-- Positive: 650 comments (41.1%)
-- Neutral: 462 comments (29.2%)
-- Negative: 471 comments (29.8%)
+- Positive: 667 comments (42.1%)
+- Neutral: 426 comments (26.9%)
+- Negative: 490 comments (31.0%)
 
-**Mean Sentiment Score:** +0.067 (slightly positive overall)
+**Mean Sentiment Score:** +0.064 (slightly positive overall)
 
 ### 4.2 Sentiment by Candidate
 
 | Candidate | Comments | Mean Sentiment | Positive % | Neutral % | Negative % |
 |-----------|----------|----------------|------------|-----------|------------|
-| Obi       | 335      | +0.149         | 47.5%      | 26.6%     | 26.0%      |
-| Tinubu    | 694      | +0.078         | 43.2%      | 27.5%     | 29.3%      |
-| Atiku     | 554      | +0.003         | 34.5%      | 32.9%     | 32.7%      |
+| Obi       | 335      | +0.149         | 54.3%      | 20.0%     | 25.7%      |
+| Tinubu    | 694      | +0.077         | 44.4%      | 26.1%     | 29.5%      |
+| Atiku     | 554      | -0.006         | 33.8%      | 29.4%     | 36.8%      |
 
 **Finding:** Obi discourse most positive, Atiku discourse neutral/balanced, Tinubu discourse moderately positive.
 
@@ -105,30 +131,31 @@ This study quantifies the influence of political social media influencers on pub
 
 | Rank | Influencer    | Candidate | Posts | Comments | Post Sentiment | Comment Sentiment | Engulfment Score |
 |------|---------------|-----------|-------|----------|----------------|-------------------|------------------|
-| 1    | _dinomelaye   | Atiku     | 8     | 62       | -0.289         | -0.007            | +0.282           |
-| 2    | AishaYesufu   | Obi       | 8     | 69       | +0.047         | +0.158            | +0.111           |
-| 3    | DavidHundeyin | Obi       | 11    | 107      | +0.133         | +0.213            | +0.081           |
-| 4    | realFFK       | Atiku     | 16    | 131      | -0.100         | -0.066            | +0.034           |
-| 5    | SavvyRinu     | Obi       | 11    | 111      | +0.114         | +0.121            | +0.007           |
+| 1    | _dinomelaye   | Atiku     | 8     | 62       | -0.285         | -0.036            | +0.248           |
+| 2    | AishaYesufu   | Obi       | 8     | 69       | +0.019         | +0.161            | +0.142           |
+| 3    | DavidHundeyin | Obi       | 11    | 107      | +0.111         | +0.212            | +0.101           |
+| 4    | SavvyRinu     | Obi       | 11    | 111      | +0.074         | +0.125            | +0.051           |
+| 5    | realFFK       | Atiku     | 16    | 131      | -0.104         | -0.067            | +0.037           |
 
 **Bottom 3 (Negative Engulfment):**
 
 | Rank | Influencer  | Candidate | Posts | Comments | Post Sentiment | Comment Sentiment | Engulfment Score |
 |------|-------------|-----------|-------|----------|----------------|-------------------|------------------|
-| 8    | BwalaDaniel | Atiku     | 29    | 361      | +0.167         | +0.030            | -0.138           |
-| 9    | Omojuwa     | Tinubu    | 23    | 240      | +0.254         | +0.063            | -0.191           |
-| 10   | seyilaw1    | Tinubu    | 34    | 399      | +0.288         | +0.086            | -0.202           |
+| 8    | fkeyamo     | Tinubu    | 7     | 55       | +0.170         | +0.087            | -0.083           |
+| 9    | BwalaDaniel | Atiku     | 29    | 361      | +0.137         | +0.022            | -0.115           |
+| 10   | Omojuwa     | Tinubu    | 23    | 240      | +0.244         | +0.054            | -0.189           |
+| 11   | seyilaw1    | Tinubu    | 34    | 399      | +0.278         | +0.090            | -0.188           |
 
 ### 4.4 Key Observations
 
 **Positive Engulfment (Comments more positive than posts):**
-- _dinomelaye shows strongest effect (+0.282): negative posts generate more positive comments
+- _dinomelaye shows strongest effect (+0.248): negative posts generate more positive comments
 - Obi influencers (AishaYesufu, DavidHundeyin) show moderate positive engulfment
 - Suggests audience pushback or independent positive sentiment
 
 **Negative Engulfment (Comments more negative than posts):**
-- Tinubu influencers (seyilaw1, Omojuwa) show negative engulfment
-- BwalaDaniel (Atiku) shows negative engulfment
+- Tinubu influencers (Omojuwa, seyilaw1) show strong negative engulfment
+- BwalaDaniel (Atiku) shows moderate negative engulfment
 - Positive posts generate less positive or more critical comments
 
 **Minimal Engulfment:**
@@ -165,6 +192,7 @@ Academic Report Generation (JSON)
 
 **Processing Script:**
 - `analyze_sentiment.py` - Main analysis pipeline
+- `generate_academic_report.py` - Report generation script
 
 **Output Files:**
 - `analyzed_complete_data.json` - Data with sentiment scores

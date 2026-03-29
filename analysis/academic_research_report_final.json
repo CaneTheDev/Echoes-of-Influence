@@ -2,9 +2,10 @@
   "metadata": {
     "title": "Echoes of Influence: Measuring Social Media Influencer Impact on Voter Perception",
     "subtitle": "Nigerian 2023 Presidential Election Twitter Analysis",
-    "generated_at": "2026-03-29T17:37:24.509536",
-    "methodology": "Lexicon Pattern Matching with Nigerian Political Vernacular",
+    "generated_at": "2026-03-29T18:56:36.559420",
+    "methodology": "Definition-Based Sentiment Scoring with Nigerian Pidgin Lexicon",
     "sentiment_tool": "VADER (Valence Aware Dictionary and sEntiment Reasoner)",
+    "lexicon_integration": "1,852 Nigerian Pidgin terms with 844 sentiment-scored words",
     "data_source": "Twitter/X Platform",
     "election_period": "May 2022 - March 2023"
   },
@@ -14,16 +15,16 @@
     "total_comments": 1583,
     "average_comments_per_post": 10.41,
     "overall_sentiment": {
-      "mean": 0.0668,
-      "positive_count": 650,
-      "neutral_count": 462,
-      "negative_count": 471,
-      "positive_percentage": 41.06,
-      "neutral_percentage": 29.19,
-      "negative_percentage": 29.75
+      "mean": 0.0635,
+      "positive_count": 667,
+      "neutral_count": 426,
+      "negative_count": 490,
+      "positive_percentage": 42.14,
+      "neutral_percentage": 26.91,
+      "negative_percentage": 30.95
     },
     "post_sentiment": {
-      "mean": 0.148
+      "mean": 0.124
     }
   },
   "candidate_analysis": {
@@ -36,15 +37,15 @@
       ],
       "influencer_count": 4,
       "total_comments": 335,
-      "mean_sentiment": 0.1494,
-      "mean_post_sentiment": 0.1309,
+      "mean_sentiment": 0.1493,
+      "mean_post_sentiment": 0.0739,
       "sentiment_distribution": {
-        "positive": 159,
-        "neutral": 89,
-        "negative": 87,
-        "positive_percentage": 47.46,
-        "neutral_percentage": 26.57,
-        "negative_percentage": 25.97
+        "positive": 166,
+        "neutral": 80,
+        "negative": 89,
+        "positive_percentage": 49.55,
+        "neutral_percentage": 23.88,
+        "negative_percentage": 26.57
       }
     },
     "atiku": {
@@ -55,15 +56,15 @@
       ],
       "influencer_count": 3,
       "total_comments": 554,
-      "mean_sentiment": 0.0032,
-      "mean_post_sentiment": 0.018,
+      "mean_sentiment": -0.0056,
+      "mean_post_sentiment": 0.0003,
       "sentiment_distribution": {
-        "positive": 191,
-        "neutral": 182,
-        "negative": 181,
-        "positive_percentage": 34.48,
-        "neutral_percentage": 32.85,
-        "negative_percentage": 32.67
+        "positive": 194,
+        "neutral": 165,
+        "negative": 195,
+        "positive_percentage": 35.02,
+        "neutral_percentage": 29.78,
+        "negative_percentage": 35.2
       }
     },
     "tinubu": {
@@ -74,40 +75,19 @@
       ],
       "influencer_count": 3,
       "total_comments": 694,
-      "mean_sentiment": 0.0776,
-      "mean_post_sentiment": 0.265,
+      "mean_sentiment": 0.0773,
+      "mean_post_sentiment": 0.2538,
       "sentiment_distribution": {
-        "positive": 300,
-        "neutral": 191,
-        "negative": 203,
-        "positive_percentage": 43.23,
-        "neutral_percentage": 27.52,
-        "negative_percentage": 29.25
+        "positive": 307,
+        "neutral": 181,
+        "negative": 206,
+        "positive_percentage": 44.24,
+        "neutral_percentage": 26.08,
+        "negative_percentage": 29.68
       }
     }
   },
   "influencer_analysis": [
-    {
-      "name": "_dinomelaye",
-      "candidate": "atiku",
-      "posts_analyzed": 8,
-      "comments_analyzed": 62,
-      "average_comments_per_post": 7.75,
-      "post_sentiment": {
-        "mean": -0.2885
-      },
-      "comment_sentiment": {
-        "mean": -0.0066,
-        "positive_count": 22,
-        "neutral_count": 16,
-        "negative_count": 24,
-        "positive_percentage": 35.48,
-        "neutral_percentage": 25.81,
-        "negative_percentage": 38.71
-      },
-      "engulfment_score": 0.2819,
-      "engulfment_interpretation": "Strong positive engulfment - comments significantly more positive than posts"
-    },
     {
       "name": "AishaYesufu",
       "candidate": "obi",
@@ -115,61 +95,19 @@
       "comments_analyzed": 69,
       "average_comments_per_post": 8.62,
       "post_sentiment": {
-        "mean": 0.0468
+        "mean": 0.0189
       },
       "comment_sentiment": {
-        "mean": 0.158,
-        "positive_count": 35,
-        "neutral_count": 18,
-        "negative_count": 16,
-        "positive_percentage": 50.72,
-        "neutral_percentage": 26.09,
-        "negative_percentage": 23.19
+        "mean": 0.1605,
+        "positive_count": 36,
+        "neutral_count": 19,
+        "negative_count": 14,
+        "positive_percentage": 52.17,
+        "neutral_percentage": 27.54,
+        "negative_percentage": 20.29
       },
-      "engulfment_score": 0.1112,
-      "engulfment_interpretation": "Moderate positive engulfment - comments somewhat more positive than posts"
-    },
-    {
-      "name": "DavidHundeyin",
-      "candidate": "obi",
-      "posts_analyzed": 11,
-      "comments_analyzed": 107,
-      "average_comments_per_post": 9.73,
-      "post_sentiment": {
-        "mean": 0.1326
-      },
-      "comment_sentiment": {
-        "mean": 0.2134,
-        "positive_count": 60,
-        "neutral_count": 21,
-        "negative_count": 26,
-        "positive_percentage": 56.07,
-        "neutral_percentage": 19.63,
-        "negative_percentage": 24.3
-      },
-      "engulfment_score": 0.0808,
-      "engulfment_interpretation": "Moderate positive engulfment - comments somewhat more positive than posts"
-    },
-    {
-      "name": "realFFK",
-      "candidate": "atiku",
-      "posts_analyzed": 16,
-      "comments_analyzed": 131,
-      "average_comments_per_post": 8.19,
-      "post_sentiment": {
-        "mean": -0.0997
-      },
-      "comment_sentiment": {
-        "mean": -0.066,
-        "positive_count": 43,
-        "neutral_count": 32,
-        "negative_count": 56,
-        "positive_percentage": 32.82,
-        "neutral_percentage": 24.43,
-        "negative_percentage": 42.75
-      },
-      "engulfment_score": 0.0337,
-      "engulfment_interpretation": "Minimal engulfment - comments align with post sentiment"
+      "engulfment_score": 0.1416,
+      "engulfment_interpretation": "Strong positive engulfment - comments significantly more positive than posts"
     },
     {
       "name": "SavvyRinu",
@@ -178,18 +116,60 @@
       "comments_analyzed": 111,
       "average_comments_per_post": 10.09,
       "post_sentiment": {
-        "mean": 0.1143
+        "mean": 0.0739
       },
       "comment_sentiment": {
-        "mean": 0.1215,
-        "positive_count": 46,
-        "neutral_count": 36,
-        "negative_count": 29,
-        "positive_percentage": 41.44,
-        "neutral_percentage": 32.43,
-        "negative_percentage": 26.13
+        "mean": 0.1253,
+        "positive_count": 52,
+        "neutral_count": 27,
+        "negative_count": 32,
+        "positive_percentage": 46.85,
+        "neutral_percentage": 24.32,
+        "negative_percentage": 28.83
       },
-      "engulfment_score": 0.0072,
+      "engulfment_score": 0.0514,
+      "engulfment_interpretation": "Moderate positive engulfment - comments somewhat more positive than posts"
+    },
+    {
+      "name": "_dinomelaye",
+      "candidate": "atiku",
+      "posts_analyzed": 8,
+      "comments_analyzed": 62,
+      "average_comments_per_post": 7.75,
+      "post_sentiment": {
+        "mean": -0.2848
+      },
+      "comment_sentiment": {
+        "mean": -0.0363,
+        "positive_count": 21,
+        "neutral_count": 15,
+        "negative_count": 26,
+        "positive_percentage": 33.87,
+        "neutral_percentage": 24.19,
+        "negative_percentage": 41.94
+      },
+      "engulfment_score": 0.2484,
+      "engulfment_interpretation": "Strong positive engulfment - comments significantly more positive than posts"
+    },
+    {
+      "name": "realFFK",
+      "candidate": "atiku",
+      "posts_analyzed": 16,
+      "comments_analyzed": 131,
+      "average_comments_per_post": 8.19,
+      "post_sentiment": {
+        "mean": -0.1041
+      },
+      "comment_sentiment": {
+        "mean": -0.067,
+        "positive_count": 45,
+        "neutral_count": 29,
+        "negative_count": 57,
+        "positive_percentage": 34.35,
+        "neutral_percentage": 22.14,
+        "negative_percentage": 43.51
+      },
+      "engulfment_score": 0.0371,
       "engulfment_interpretation": "Minimal engulfment - comments align with post sentiment"
     },
     {
@@ -199,10 +179,10 @@
       "comments_analyzed": 55,
       "average_comments_per_post": 7.86,
       "post_sentiment": {
-        "mean": 0.1876
+        "mean": 0.1697
       },
       "comment_sentiment": {
-        "mean": 0.0778,
+        "mean": 0.087,
         "positive_count": 26,
         "neutral_count": 7,
         "negative_count": 22,
@@ -210,8 +190,50 @@
         "neutral_percentage": 12.73,
         "negative_percentage": 40.0
       },
-      "engulfment_score": -0.1098,
+      "engulfment_score": -0.0826,
       "engulfment_interpretation": "Moderate negative engulfment - comments somewhat more negative than posts"
+    },
+    {
+      "name": "DavidHundeyin",
+      "candidate": "obi",
+      "posts_analyzed": 11,
+      "comments_analyzed": 107,
+      "average_comments_per_post": 9.73,
+      "post_sentiment": {
+        "mean": 0.1115
+      },
+      "comment_sentiment": {
+        "mean": 0.212,
+        "positive_count": 61,
+        "neutral_count": 20,
+        "negative_count": 26,
+        "positive_percentage": 57.01,
+        "neutral_percentage": 18.69,
+        "negative_percentage": 24.3
+      },
+      "engulfment_score": 0.1005,
+      "engulfment_interpretation": "Strong positive engulfment - comments significantly more positive than posts"
+    },
+    {
+      "name": "pamilerin",
+      "candidate": "obi",
+      "posts_analyzed": 5,
+      "comments_analyzed": 48,
+      "average_comments_per_post": 9.6,
+      "post_sentiment": {
+        "mean": 0.0794
+      },
+      "comment_sentiment": {
+        "mean": 0.0489,
+        "positive_count": 17,
+        "neutral_count": 14,
+        "negative_count": 17,
+        "positive_percentage": 35.42,
+        "neutral_percentage": 29.17,
+        "negative_percentage": 35.42
+      },
+      "engulfment_score": -0.0305,
+      "engulfment_interpretation": "Minimal engulfment - comments align with post sentiment"
     },
     {
       "name": "BwalaDaniel",
@@ -220,19 +242,19 @@
       "comments_analyzed": 361,
       "average_comments_per_post": 12.45,
       "post_sentiment": {
-        "mean": 0.1674
+        "mean": 0.1366
       },
       "comment_sentiment": {
-        "mean": 0.0299,
-        "positive_count": 126,
-        "neutral_count": 134,
-        "negative_count": 101,
-        "positive_percentage": 34.9,
-        "neutral_percentage": 37.12,
-        "negative_percentage": 27.98
+        "mean": 0.0219,
+        "positive_count": 128,
+        "neutral_count": 121,
+        "negative_count": 112,
+        "positive_percentage": 35.46,
+        "neutral_percentage": 33.52,
+        "negative_percentage": 31.02
       },
-      "engulfment_score": -0.1375,
-      "engulfment_interpretation": "Moderate negative engulfment - comments somewhat more negative than posts"
+      "engulfment_score": -0.1146,
+      "engulfment_interpretation": "Strong negative engulfment - comments significantly more negative than posts"
     },
     {
       "name": "Omojuwa",
@@ -241,18 +263,18 @@
       "comments_analyzed": 240,
       "average_comments_per_post": 10.43,
       "post_sentiment": {
-        "mean": 0.2543
+        "mean": 0.2438
       },
       "comment_sentiment": {
-        "mean": 0.063,
-        "positive_count": 93,
-        "neutral_count": 77,
-        "negative_count": 70,
-        "positive_percentage": 38.75,
-        "neutral_percentage": 32.08,
-        "negative_percentage": 29.17
+        "mean": 0.0544,
+        "positive_count": 97,
+        "neutral_count": 70,
+        "negative_count": 73,
+        "positive_percentage": 40.42,
+        "neutral_percentage": 29.17,
+        "negative_percentage": 30.42
       },
-      "engulfment_score": -0.1914,
+      "engulfment_score": -0.1894,
       "engulfment_interpretation": "Strong negative engulfment - comments significantly more negative than posts"
     },
     {
@@ -262,118 +284,97 @@
       "comments_analyzed": 399,
       "average_comments_per_post": 11.74,
       "post_sentiment": {
-        "mean": 0.2882
+        "mean": 0.2779
       },
       "comment_sentiment": {
-        "mean": 0.0865,
-        "positive_count": 181,
-        "neutral_count": 107,
+        "mean": 0.0897,
+        "positive_count": 184,
+        "neutral_count": 104,
         "negative_count": 111,
-        "positive_percentage": 45.36,
-        "neutral_percentage": 26.82,
+        "positive_percentage": 46.12,
+        "neutral_percentage": 26.07,
         "negative_percentage": 27.82
       },
-      "engulfment_score": -0.2017,
-      "engulfment_interpretation": "Strong negative engulfment - comments significantly more negative than posts"
-    },
-    {
-      "name": "pamilerin",
-      "candidate": "obi",
-      "posts_analyzed": 5,
-      "comments_analyzed": 48,
-      "average_comments_per_post": 9.6,
-      "post_sentiment": {
-        "mean": 0.2982
-      },
-      "comment_sentiment": {
-        "mean": 0.0589,
-        "positive_count": 18,
-        "neutral_count": 14,
-        "negative_count": 16,
-        "positive_percentage": 37.5,
-        "neutral_percentage": 29.17,
-        "negative_percentage": 33.33
-      },
-      "engulfment_score": -0.2393,
+      "engulfment_score": -0.1882,
       "engulfment_interpretation": "Strong negative engulfment - comments significantly more negative than posts"
     }
   ],
   "research_findings": {
     "key_insights": [
-      "Most positive discourse: Obi (mean sentiment: 0.1494)",
-      "Most negative discourse: Atiku (mean sentiment: 0.0032)",
+      "Most positive discourse: Obi (mean sentiment: 0.1493)",
+      "Most negative discourse: Atiku (mean sentiment: -0.0056)",
       "Total data points analyzed: 1583 comments across 152 posts",
-      "Overall sentiment polarity: 0.0668"
+      "Overall sentiment polarity: 0.0635"
     ],
     "engulfment_ranking": [
       {
         "rank": 1,
         "influencer": "_dinomelaye",
         "candidate": "atiku",
-        "engulfment_score": 0.2819,
+        "engulfment_score": 0.2484,
         "interpretation": "Strong positive engulfment - comments significantly more positive than posts"
       },
       {
         "rank": 2,
         "influencer": "AishaYesufu",
         "candidate": "obi",
-        "engulfment_score": 0.1112,
-        "interpretation": "Moderate positive engulfment - comments somewhat more positive than posts"
+        "engulfment_score": 0.1416,
+        "interpretation": "Strong positive engulfment - comments significantly more positive than posts"
       },
       {
         "rank": 3,
         "influencer": "DavidHundeyin",
         "candidate": "obi",
-        "engulfment_score": 0.0808,
-        "interpretation": "Moderate positive engulfment - comments somewhat more positive than posts"
+        "engulfment_score": 0.1005,
+        "interpretation": "Strong positive engulfment - comments significantly more positive than posts"
       },
       {
         "rank": 4,
-        "influencer": "realFFK",
-        "candidate": "atiku",
-        "engulfment_score": 0.0337,
-        "interpretation": "Minimal engulfment - comments align with post sentiment"
+        "influencer": "SavvyRinu",
+        "candidate": "obi",
+        "engulfment_score": 0.0514,
+        "interpretation": "Moderate positive engulfment - comments somewhat more positive than posts"
       },
       {
         "rank": 5,
-        "influencer": "SavvyRinu",
-        "candidate": "obi",
-        "engulfment_score": 0.0072,
+        "influencer": "realFFK",
+        "candidate": "atiku",
+        "engulfment_score": 0.0371,
         "interpretation": "Minimal engulfment - comments align with post sentiment"
       },
       {
         "rank": 6,
-        "influencer": "fkeyamo",
-        "candidate": "tinubu",
-        "engulfment_score": -0.1098,
-        "interpretation": "Moderate negative engulfment - comments somewhat more negative than posts"
+        "influencer": "pamilerin",
+        "candidate": "obi",
+        "engulfment_score": -0.0305,
+        "interpretation": "Minimal engulfment - comments align with post sentiment"
       },
       {
         "rank": 7,
-        "influencer": "BwalaDaniel",
-        "candidate": "atiku",
-        "engulfment_score": -0.1375,
+        "influencer": "fkeyamo",
+        "candidate": "tinubu",
+        "engulfment_score": -0.0826,
         "interpretation": "Moderate negative engulfment - comments somewhat more negative than posts"
       },
       {
         "rank": 8,
-        "influencer": "Omojuwa",
-        "candidate": "tinubu",
-        "engulfment_score": -0.1914,
+        "influencer": "BwalaDaniel",
+        "candidate": "atiku",
+        "engulfment_score": -0.1146,
         "interpretation": "Strong negative engulfment - comments significantly more negative than posts"
       },
       {
         "rank": 9,
         "influencer": "seyilaw1",
         "candidate": "tinubu",
-        "engulfment_score": -0.2017,
+        "engulfment_score": -0.1882,
         "interpretation": "Strong negative engulfment - comments significantly more negative than posts"
       },
       {
         "rank": 10,
-        "influencer": "pamilerin",
-        "candidate": "obi",
-        "engulfment_score": -0.2393,
+        "influencer": "Omojuwa",
+        "candidate": "tinubu",
+        "engulfment_score": -0.1894,
         "interpretation": "Strong negative engulfment - comments significantly more negative than posts"
       }
     ]

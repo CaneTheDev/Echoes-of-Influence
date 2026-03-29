@@ -34,16 +34,37 @@ Here's where it gets interesting. Standard sentiment analysis tools are built fo
 - **"Idan"** (meaning "champion" or "boss")
 - **"Abeg"** (meaning "please")
 
-To help the computer understand these words, we downloaded a **Nigerian Pidgin English dictionary** - a comprehensive collection of Nigerian slang terms and their definitions. This dictionary contains over 1,000 Nigerian words and phrases with their meanings.
+To help the computer understand these words, we downloaded a **Nigerian Pidgin English dictionary** - a comprehensive collection of Nigerian slang terms and their definitions. This dictionary contains over 1,852 Nigerian words and phrases with their meanings.
 
-However, we discovered that simply having definitions wasn't enough. The sentiment analysis tool (VADER) needed to know if each word was positive, negative, or neutral. In our current implementation, VADER uses its built-in English dictionary and tries to infer sentiment from the Nigerian word definitions when it encounters unfamiliar terms.
+However, we discovered a critical challenge: the sentiment analysis tool (VADER) requires numerical scores from -4 (very negative) to +4 (very positive) for each word, but our dictionary only had definitions.
+
+**Our Solution - Definition-Based Sentiment Scoring:**
+
+We implemented an intelligent approach where VADER analyzes the sentiment of each Nigerian word's definition to determine if the word itself is positive, negative, or neutral:
+
+1. **Load the Nigerian dictionary** with all words and their definitions
+2. **For each Nigerian word**, use VADER to analyze its definition
+   - Example: "sapa" → definition: "Being broke or in financial difficulty" → VADER scores this as negative
+   - Example: "idan" → definition: "Champion, boss, or someone impressive" → VADER scores this as positive
+3. **Assign the definition's sentiment score to the Nigerian word**
+4. **Add these scored words to VADER's lexicon** so it recognizes them during analysis
+
+**Results:**
+- Successfully loaded 1,852 Nigerian terms
+- Added 844 terms with non-neutral sentiment scores to VADER
+- Nigerian Pidgin words are now properly understood and weighted in sentiment analysis
 
 **What this means in practice:**
-- When VADER sees "idan" (champion/boss), it recognizes the positive meaning from context
-- When it sees "sapa" (suffering), it picks up the negative connotation
-- For words it doesn't recognize, it looks at surrounding words to guess the sentiment
+- When VADER sees "idan" (champion/boss), it now knows this is a positive word
+- When it sees "sapa" (suffering), it recognizes it as negative
+- When it sees "wahala" (problem/trouble), it scores it as negative
+- Nigerian Pidgin words carry their proper cultural sentiment weight
 
-This approach works reasonably well because many Nigerian Pidgin words are derived from or mixed with English, allowing VADER to make educated guesses about sentiment.
+This approach works because:
+- Definitions contain sentiment-bearing English words that VADER already understands
+- "Being broke or in financial difficulty" clearly signals negative sentiment
+- "Champion, boss, or someone impressive" clearly signals positive sentiment
+- The sentiment of the definition accurately reflects the sentiment of the Nigerian word itself
 
 ### Step 3: Teaching the Computer to Read Emotions
 
@@ -76,26 +97,26 @@ We call this the **Engulfment Score**:
 ## What We Found
 
 ### Overall Sentiment
-- **41% of comments were positive** about the candidates
-- **30% were negative**
-- **29% were neutral**
+- **42.1% of comments were positive** about the candidates
+- **31.0% were negative**
+- **26.9% were neutral**
 
 ### By Candidate
-- **Peter Obi** had the most positive discussions (47.5% positive comments)
-- **Atiku Abubakar** had balanced/neutral discussions (34.5% positive)
-- **Bola Tinubu** had moderately positive discussions (43.2% positive)
+- **Peter Obi** had the most positive discussions (average sentiment: +0.149)
+- **Bola Tinubu** had moderately positive discussions (average sentiment: +0.077)
+- **Atiku Abubakar** had nearly neutral discussions (average sentiment: -0.006)
 
 ### Influencer Impact (The Engulfment Effect)
 
 **Strongest Positive Engulfment:**
-1. **_dinomelaye** (+0.282) - His negative posts generated more positive comments (people pushed back)
-2. **AishaYesufu** (+0.111) - Her posts amplified positive sentiment
-3. **DavidHundeyin** (+0.081) - Moderate positive amplification
+1. **_dinomelaye** (+0.248) - His negative posts generated more positive comments (people pushed back)
+2. **AishaYesufu** (+0.142) - Her posts amplified positive sentiment
+3. **DavidHundeyin** (+0.101) - Moderate positive amplification
 
 **Negative Engulfment (Reverse Effect):**
-1. **seyilaw1** (-0.202) - His positive posts got more negative comments
-2. **Omojuwa** (-0.191) - Similar reverse effect
-3. **BwalaDaniel** (-0.138) - Positive posts met with criticism
+1. **Omojuwa** (-0.189) - His positive posts got more negative comments
+2. **seyilaw1** (-0.188) - Similar reverse effect
+3. **BwalaDaniel** (-0.115) - Positive posts met with criticism
 
 **What This Means:**
 - Some influencers amplify sentiment (people agree and intensify)
@@ -200,30 +221,48 @@ The lexicon is a comprehensive dictionary of Nigerian Pidgin English - a collect
 
 ### How It Works with Sentiment Analysis
 
-The sentiment analysis tool (VADER) doesn't automatically know if Nigerian words are positive or negative. Here's how it handles them:
+The sentiment analysis tool (VADER) now properly uses the Nigerian dictionary to score Nigerian Pidgin words. Here's how our implementation works:
 
-**Method 1: Context-Based Inference**
-- VADER reads the definition of unfamiliar words
-- It analyzes the sentiment of the definition itself
-- Example: "sapa" → definition contains "broke" and "difficulty" → negative sentiment
+**Our Method: Definition-Based Sentiment Inference**
 
-**Method 2: Surrounding Words**
-- If VADER doesn't recognize a word, it looks at nearby words
-- Example: "This guy na idan" → "guy" is neutral, but the enthusiastic tone suggests positive
+1. **Load the Nigerian dictionary** (1,852 Nigerian terms with definitions)
+2. **For each word, analyze its definition's sentiment using VADER**
+   - "sapa" → "Being broke or in financial difficulty" → VADER analyzes this text → negative score
+   - "idan" → "Champion, boss, or someone impressive" → VADER analyzes this text → positive score
+   - "wahala" → "Problem, trouble, or difficulty" → VADER analyzes this text → negative score
+3. **Assign the definition's sentiment score to the Nigerian word**
+4. **Add these scored words to VADER's lexicon** (844 words with non-neutral sentiment)
+5. **Analyze all comments** with the enhanced lexicon that understands Nigerian Pidgin
 
-**Method 3: English Cognates**
-- Many Nigerian Pidgin words are derived from English
-- Example: "ginger" (motivate) → VADER recognizes the positive English meaning
+**Example in Action:**
+
+Comment: "This guy na idan, he go fix our sapa"
+
+- VADER sees "idan" → looks it up in Nigerian lexicon → finds positive score
+- VADER sees "sapa" → looks it up in Nigerian lexicon → finds negative score
+- VADER sees "fix" → already knows this is positive from English
+- Combined analysis: Overall positive sentiment (fixing the suffering)
+
+**Why This Works:**
+
+- Definitions are written in English that VADER already understands
+- Sentiment-bearing words in definitions ("broke", "champion", "trouble") signal the word's sentiment
+- The definition's sentiment accurately reflects the Nigerian word's cultural meaning
+- This approach captures Nigerian context without manually scoring 1,852 words
+
+**Actual Results:**
+- ✅ 1,852 Nigerian terms loaded from dictionary
+- ✅ 844 terms with sentiment scores added to VADER
+- ✅ Nigerian Pidgin words now properly weighted in analysis
+- ✅ Cultural context from Nigerian expressions captured
 
 ### Limitations
 
-Our current implementation uses the Nigerian dictionary as a reference but doesn't have explicit sentiment scores for each term. This means:
-- ✅ VADER can understand context better with Nigerian definitions
-- ✅ It performs reasonably well on mixed English-Pidgin text
-- ❌ It may miss subtle sentiment in purely Pidgin expressions
-- ❌ Political-specific terms (like "Obidient") aren't in the dictionary
-
-**Future Enhancement:** A more robust approach would involve manually scoring each Nigerian political term from -4 to +4, similar to how VADER's English lexicon works.
+While our implementation successfully integrates Nigerian Pidgin, some limitations remain:
+- Political neologisms (like "Obidient") may not be in the base dictionary
+- Sarcasm and irony are difficult for any sentiment analysis tool
+- Context-dependent meanings may be missed
+- Regional variations in Nigerian Pidgin usage
 
 ---
 

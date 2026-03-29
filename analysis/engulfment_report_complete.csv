@@ -1,0 +1,11 @@
+influencer,candidate,num_posts,num_comments,avg_post_sentiment,avg_comment_sentiment,positive_comments,neutral_comments,negative_comments,engulfment_score
+AishaYesufu,obi,8,69,0.019,0.161,36,19,14,0.142
+SavvyRinu,obi,11,111,0.074,0.125,52,27,32,0.051
+_dinomelaye,atiku,8,62,-0.285,-0.036,21,15,26,0.248
+realFFK,atiku,16,131,-0.104,-0.067,45,29,57,0.037
+fkeyamo,tinubu,7,55,0.17,0.087,26,7,22,-0.083
+DavidHundeyin,obi,11,107,0.111,0.212,61,20,26,0.101
+pamilerin,obi,5,48,0.079,0.049,17,14,17,-0.03
+BwalaDaniel,atiku,29,361,0.137,0.022,128,121,112,-0.115
+Omojuwa,tinubu,23,240,0.244,0.054,97,70,73,-0.189
+seyilaw1,tinubu,34,399,0.278,0.09,184,104,111,-0.188

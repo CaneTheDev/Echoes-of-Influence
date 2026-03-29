@@ -16,13 +16,13 @@
         "sentiment": 0.0054,
         "comment_sentiments": [
           0.0,
-          -0.5418,
+          -0.6725,
           0.89,
           -0.7876,
           0.0,
           -0.6463
         ],
-        "avg_comment_sentiment": -0.18094999999999997
+        "avg_comment_sentiment": -0.20273333333333332
       },
       {
         "post": "I am angry with Peter Obi on behalf of Charles Soludo",
@@ -33,15 +33,15 @@
           "Leave my man abeg. ",
           "E be like those days in primary school when the teacher will say to us “ALL STAND”… what a standing ovation from both young and elderly"
         ],
-        "sentiment": -0.5106,
+        "sentiment": -0.4978,
         "comment_sentiments": [
           0.8176,
-          -0.296,
-          0.872,
-          -0.0516,
+          -0.222,
+          0.8649,
+          0.0305,
           0.3612
         ],
-        "avg_comment_sentiment": 0.34064
+        "avg_comment_sentiment": 0.37044
       },
       {
         "post": "Pressssing neck ",
@@ -55,14 +55,14 @@
         ],
         "sentiment": 0.0,
         "comment_sentiments": [
-          0.6486,
+          0.679,
           -0.5267,
-          0.7783,
+          0.607,
           0.0,
-          -0.2263,
+          -0.4288,
           0.25
         ],
-        "avg_comment_sentiment": 0.15398333333333333
+        "avg_comment_sentiment": 0.09675
       },
       {
         "post": "Na popular we wan Chop ?? Dey play .\n\nAll we need right now is competent leaders .\nPeople that will take this nation to the next level .\n\nWe shall recover all what we've lost .\nTomorrow let's vote right.",
@@ -74,16 +74,16 @@
           "Very very popular actually",
           "So Aisha Yesufu, Chinedu is competent for Lagos Governorship by your judgment. It's over... Nobody dey normal for this country again, make we just dey roll dice dey go."
         ],
-        "sentiment": 0.6767,
+        "sentiment": 0.7201,
         "comment_sentiments": [
           0.8797,
           0.4939,
           0.0,
           0.0,
           0.5222,
-          0.3182
+          0.5339
         ],
-        "avg_comment_sentiment": 0.369
+        "avg_comment_sentiment": 0.40495
       },
       {
         "post": "Let me know where Peter Obi was nepotistic so I can help you call him out. They have stolen your future and you are here wasting the effort your mum spent on bringing you up. \nhttps://\nx.com/iniestasolobab\n/iniestasolobaby/status/1635606253262065664\n…",
@@ -130,9 +130,9 @@
         "sentiment": -0.5129,
         "comment_sentiments": [
           0.1449,
-          -0.3169,
+          0.3244,
           0.0,
-          0.0,
+          -0.0133,
           0.9169,
           0.3818,
           0.0,
@@ -141,7 +141,7 @@
           0.4019,
           0.2625
         ],
-        "avg_comment_sentiment": 0.11494545454545455
+        "avg_comment_sentiment": 0.17203636363636365
       },
       {
         "post": "The irony of this all is that I started supporting Frank Nweke Jnr even before I started supporting Peter Obi & I have constantly been tweeting about \n@FrankNwekeII\n\nMany of them who never believed we could pull off a Peter Obi win paid no heed to that.\nThey only did after Feb 25th \nhttps://\nx.com/chude__/status\n/chude__/status/1635270752646881282\n…",
@@ -167,15 +167,15 @@
         "sentiment": 0.802,
         "comment_sentiments": [
           -0.7643,
-          0.2382,
-          -0.6931,
+          0.0539,
+          -0.7438,
           -0.1429,
           0.4019,
-          0.0511,
+          0.2641,
           0.0,
           0.4284,
           0.0,
-          -0.1027,
+          -0.3801,
           0.0,
           0.8387,
           0.7184,
@@ -184,7 +184,7 @@
           -0.0258,
           0.1854
         ],
-        "avg_comment_sentiment": 0.1479529411764706
+        "avg_comment_sentiment": 0.13034117647058824
       },
       {
         "post": "Those players need to talk to Ngolo Kante  tf is that fit?",
@@ -199,19 +199,19 @@
           "Between APC supporters and that orange beret man’s supporters, I don’t know who’s more foolish. You need to be so stupid to be supporting a candidate that can’t even win his ward, not to talk of local government.",
           "Video: National Security Adviser, Malam Nuhu Ribadu, attended the Janazah prayer for Hajiya Umma El-Rufai, the mother of Former Governor of Kaduna State, Nasir Elrufai at the National Mosque in Abuja,"
         ],
-        "sentiment": 0.3612,
+        "sentiment": 0.0819,
         "comment_sentiments": [
           0.626,
           -0.128,
           0.3612,
           0.0,
-          0.2732,
+          0.3342,
           0.0,
           -0.6114,
-          0.6947,
-          0.34
+          0.6316,
+          0.2954
         ],
-        "avg_comment_sentiment": 0.17285555555555554
+        "avg_comment_sentiment": 0.16766666666666666
       }
     ]
   },
@@ -245,20 +245,20 @@
           0.4588,
           0.9058,
           0.7003,
-          0.8885,
+          0.8988,
           0.4215,
           0.3818,
           0.4588,
           0.7089,
-          0.6597,
-          0.5686,
+          0.7851,
+          0.4497,
           0.7845,
-          0.8481,
+          0.8581,
           -0.5994,
-          -0.0013,
+          0.2439,
           0.5719
         ],
-        "avg_comment_sentiment": 0.50466875
+        "avg_comment_sentiment": 0.52166875
       },
       {
         "post": "Na why we dey call an G.O.A.T",
@@ -279,25 +279,25 @@
           "Coz he de always show up ",
           "Greatest of all time"
         ],
-        "sentiment": 0.0,
+        "sentiment": 0.0981,
         "comment_sentiments": [
           0.0,
           0.0,
           0.0,
-          0.3612,
+          0.437,
+          0.0981,
+          0.1714,
           0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.9545,
-          0.4215,
+          0.0981,
+          0.9368,
+          0.5038,
           0.6369,
-          0.0,
-          0.0,
+          0.0981,
+          0.0981,
           0.0,
           0.6369
         ],
-        "avg_comment_sentiment": 0.20073333333333335
+        "avg_comment_sentiment": 0.24768
       },
       {
         "post": "To address the second question, there is evidence that our participation is essential for change. \n\nPeter Obi, is not the center stage in this race. You are at the center of this election.",
@@ -315,7 +315,7 @@
         ],
         "sentiment": 0.0,
         "comment_sentiments": [
-          -0.1877,
+          0.0027,
           0.4574,
           0.0,
           -0.3309,
@@ -323,10 +323,10 @@
           0.4199,
           0.3307,
           -0.3612,
-          -0.2302,
+          -0.1652,
           0.5574
         ],
-        "avg_comment_sentiment": 0.14955999999999997
+        "avg_comment_sentiment": 0.17509999999999998
       },
       {
         "post": "This swimming pool video from Africa is going viral worldwide",
@@ -339,13 +339,13 @@
         ],
         "sentiment": 0.0,
         "comment_sentiments": [
-          -0.0762,
-          -0.3612,
+          -0.1937,
+          -0.4024,
           -0.6486,
           0.8999,
-          -0.5606
+          -0.2569
         ],
-        "avg_comment_sentiment": -0.14933999999999997
+        "avg_comment_sentiment": -0.12033999999999997
       },
       {
         "post": "Dey just told us dat de ballot paper has finished here in Saburi 2 Abuja ...where as we have almost 1000 people yet to vote...",
@@ -367,26 +367,26 @@
           "Our drone is fulling on ground watching them",
           "Sebi You INEC chairman don announce now....who win as a president elect Rinu you lie too much"
         ],
-        "sentiment": 0.0,
+        "sentiment": 0.0981,
         "comment_sentiments": [
           0.8885,
           -0.6747,
           -0.3412,
-          -0.6597,
+          -0.6282,
           0.0,
           0.0,
           0.0869,
           0.0,
-          0.0,
+          0.2217,
           -0.6037,
           -0.6486,
           0.5106,
           0.4404,
           0.0,
           0.0,
-          0.5859
+          0.5362
         ],
-        "avg_comment_sentiment": -0.02597499999999999
+        "avg_comment_sentiment": -0.013256249999999992
       },
       {
         "post": "Obi! Obi! Obi! Obi !",
@@ -401,13 +401,13 @@
         "sentiment": 0.0,
         "comment_sentiments": [
           0.0,
-          0.0,
-          0.3328,
-          0.7096,
+          -0.1176,
+          0.0452,
+          0.7416,
           0.6884,
-          0.0
+          -0.2941
         ],
-        "avg_comment_sentiment": 0.28846666666666665
+        "avg_comment_sentiment": 0.17725000000000002
       },
       {
         "post": "We delivered! \nApc 15 \nPdp 7 \n4 people tweeting in a room ",
@@ -418,15 +418,15 @@
           "That guy dancing is everything...",
           "Where is this?"
         ],
-        "sentiment": 0.0,
+        "sentiment": -0.1903,
         "comment_sentiments": [
-          0.0,
+          -0.1903,
           0.6696,
           0.4215,
           0.0,
           0.0
         ],
-        "avg_comment_sentiment": 0.21822
+        "avg_comment_sentiment": 0.18016
       },
       {
         "post": "A female athlete is going viral because men are falling in love with the facial expression she made",
@@ -437,7 +437,7 @@
           " Erling Haaland’s dating history..\n\n2022 Isabel Johansen   (21yrs)\n2023 Isabel Johansen   (22yrs)\n2024 Isabel Johansen   (23yrs)\n2025 Isabel Johansen    (24yrs)….𝗦𝗵𝗼𝘄 𝗺𝗼𝗿𝗲",
           "A Nigerian man has reportedly won a court case against his ex-girlfriend after sponsoring her education with the understanding that they would get married after graduation.\n\nAccording to the case, the lady’s family allegedly agreed to the arrangement before he took full"
         ],
-        "sentiment": 0.5574,
+        "sentiment": -0.0231,
         "comment_sentiments": [
           -0.3071,
           0.5538,
@@ -469,12 +469,12 @@
           0.5707,
           0.0,
           0.0,
-          0.5994,
-          0.4045,
+          0.6049,
+          0.1334,
           0.0351,
-          0.0
+          -0.1265
         ],
-        "avg_comment_sentiment": 0.2488
+        "avg_comment_sentiment": 0.20959
       },
       {
         "post": "JUST IN: Hollywood actor Will Smith daughter Willow jumped up from lunch with her brother Jaden and walked out the restaurant after fans started recording her which led to Willow feeling uncomfortable.",
@@ -486,16 +486,16 @@
           "This Ramadan, Three Crowns Milk shared in the moments that mattered most, bringing nourishment, joy and smiles to thousands of Muslim faithfuls.\n\nMay the blessings of the season continue to fill every home with warmth, care, and treasured memories.",
           "I paid a courtesy visit today to former Vice President, His Excellency, Alhaji Atiku Abubakar, at his Abuja residence.\n\nWe had a productive discussion aimed at forging a common front to reposition our dear nation on the right trajectory. - RMK"
         ],
-        "sentiment": -0.2732,
+        "sentiment": -0.1428,
         "comment_sentiments": [
           0.0,
           -0.4939,
           -0.128,
           -0.1531,
           0.9715,
-          0.8225
+          0.8125
         ],
-        "avg_comment_sentiment": 0.16983333333333336
+        "avg_comment_sentiment": 0.16816666666666666
       },
       {
         "post": "When Peter Obi said “structures of criminality”, can you now see those structures showcasing themselves?",
@@ -523,7 +523,7 @@
           -0.4927,
           -0.5574,
           0.0,
-          -0.4019,
+          -0.2973,
           -0.7485,
           -0.4019,
           0.0,
@@ -538,7 +538,7 @@
           -0.6249,
           -0.6597
         ],
-        "avg_comment_sentiment": -0.3303
+        "avg_comment_sentiment": -0.32414705882352945
       }
     ]
   },
@@ -560,10 +560,10 @@
           0.1802,
           0.2796,
           0.4215,
-          -0.8343,
+          -0.8269,
           -0.7506
         ],
-        "avg_comment_sentiment": -0.14072
+        "avg_comment_sentiment": -0.13924
       },
       {
         "post": "APC in wicked desperation used  a very old video to lie and propagate falsehood. Dino is so important to the extent una dey use me take market dead body. Atiku joooooooo.....Atiku jareeeeeee",
@@ -574,15 +574,15 @@
           "Old but nah you we dey laff you like this .",
           "You caused it because you are never in one place.... Today you are PDP tomorrow APC. So why won't you be caught. We know that it's old video but that was when you are mingling with them. You are actually parts of PDP problem. I advise you to be OBIDIENT. E get why."
         ],
-        "sentiment": -0.8531,
+        "sentiment": -0.8382,
         "comment_sentiments": [
           -0.2373,
           0.0,
-          0.5624,
-          0.3919,
-          -0.5499
+          -0.133,
+          0.6198,
+          -0.7866
         ],
-        "avg_comment_sentiment": 0.03341999999999999
+        "avg_comment_sentiment": -0.10741999999999999
       },
       {
         "post": "APC in wicked desperation used  a very old video to lie and propagate falsehood. Dino is so important to the extent una dey use me take market dead body. Atiku joooooooo.....Atiku jareeeeeee",
@@ -596,18 +596,18 @@
           "Market dead body? As we entered into the year 2023, channels TV mourned the lives of their guests who died in 2022, Yinka Odumakin if I can remember was one of them. I saw the obituaries of over 5 persons who kept on saying PMB will die or is already dead. Buhari is alive o!",
           "Oga why na\nAtiku ke\nHow many people\nFor me I'm not dying now"
         ],
-        "sentiment": -0.8531,
+        "sentiment": -0.8382,
         "comment_sentiments": [
           -0.763,
           0.0,
-          0.4098,
+          0.2459,
           0.0,
           0.0,
           0.0,
           -0.9523,
           0.0
         ],
-        "avg_comment_sentiment": -0.1631875
+        "avg_comment_sentiment": -0.183675
       },
       {
         "post": "Peoples protest in support of Atiku",
@@ -628,11 +628,11 @@
           0.875,
           0.0,
           -0.5994,
-          -0.1531,
+          -0.4822,
           -0.743,
-          -0.7537
+          -0.8241
         ],
-        "avg_comment_sentiment": -0.2386
+        "avg_comment_sentiment": -0.2885375
       },
       {
         "post": "CSO's supports Atiku's call for cancelation of election.",
@@ -650,18 +650,18 @@
         ],
         "sentiment": 0.3612,
         "comment_sentiments": [
-          -0.25,
-          -0.4019,
+          -0.1284,
+          -0.5983,
           0.3384,
-          0.3699,
-          0.802,
+          0.437,
+          0.8216,
           0.8176,
           -0.6908,
           -0.3313,
           0.0,
           -0.34
         ],
-        "avg_comment_sentiment": 0.03139000000000001
+        "avg_comment_sentiment": 0.03258
       },
       {
         "post": "G5 has no relevance in just concluded presidential election. The G5 who could not deliver themselves  for their senate bid cannot be the ones claiming glory in Atiku loss. Even Wike outside thuggery and coercion of INEC officials had nothing to contribute to APC votes in Rivers.",
@@ -675,12 +675,12 @@
         "sentiment": 0.0,
         "comment_sentiments": [
           0.1027,
-          0.8647,
+          0.8393,
           -0.4717,
           -0.1904,
           0.7261
         ],
-        "avg_comment_sentiment": 0.20627999999999996
+        "avg_comment_sentiment": 0.2012
       },
       {
         "post": "Atiku is coming",
@@ -698,7 +698,7 @@
         "sentiment": 0.0,
         "comment_sentiments": [
           0.0772,
-          0.9109,
+          0.8808,
           0.0,
           0.0,
           0.0,
@@ -707,7 +707,7 @@
           -0.34,
           -0.815
         ],
-        "avg_comment_sentiment": -0.018544444444444436
+        "avg_comment_sentiment": -0.021888888888888885
       },
       {
         "post": "Atiku lead the struggle",
@@ -727,20 +727,20 @@
         ],
         "sentiment": -0.3182,
         "comment_sentiments": [
-          -0.6486,
+          -0.4855,
           0.6486,
           0.0,
           -0.68,
           -0.3182,
-          0.4767,
-          0.8523,
-          0.7845,
+          0.3798,
+          0.6908,
+          0.7301,
           0.8625,
-          0.0,
-          0.3164,
+          0.0819,
+          -0.158,
           -0.128
         ],
-        "avg_comment_sentiment": 0.18051666666666666
+        "avg_comment_sentiment": 0.13533333333333333
       }
     ]
   },
@@ -757,15 +757,15 @@
           "Rest, them carry you handicap. You mention “pussy” abi you nor mention?",
           "Dear Mr Femi, you see this war you’re carelessly breeding\n  Baba??? For too long many people are keeping quiet! It’s not speaking grammar! Try and contain your emotion \n\n  If you guys don’t stop all these rascalities, that thing you wishing Nigerians will consume you first!"
         ],
-        "sentiment": -0.9459,
+        "sentiment": -0.9452,
         "comment_sentiments": [
           -0.3781,
           0.1695,
           0.0,
-          0.0,
-          -0.7744
+          0.2608,
+          -0.7669
         ],
-        "avg_comment_sentiment": -0.1966
+        "avg_comment_sentiment": -0.14294
       },
       {
         "post": "What \n@PeterObi\n, \n@atiku\n\n& their thugs did to the CJN is despicable.They lied on him, defamed him, rubbished his reputation & sought to humiliate, blackmail, undermine, destroy & disgrace him out of office.These savages & barbarians seek to destroy all our reverred institutions.",
@@ -781,12 +781,12 @@
         "comment_sentiments": [
           -0.3595,
           -0.5859,
-          0.0,
+          -0.1173,
           0.126,
           -0.7009,
           0.0
         ],
-        "avg_comment_sentiment": -0.25338333333333335
+        "avg_comment_sentiment": -0.2729333333333333
       },
       {
         "post": "Between APC supporters and that orange beret man’s supporters, I don’t know who’s more foolish. You need to be so stupid to be supporting a candidate that can’t even win his ward, not to talk of local government.",
@@ -797,15 +797,15 @@
           "Tinubu Hails Ace Journalist, Babajide Kolade-Otitoju, on His 60th Birthday.\n\n\n@asovilladigital\n | \n@BabajideOtitoju",
           "The Kwankwasiyya Movement has officially announced that its leader, Senator Rabiu Musa Kwankwaso, is joining ADC"
         ],
-        "sentiment": 0.6947,
+        "sentiment": 0.6316,
         "comment_sentiments": [
-          0.34,
+          0.2954,
           0.1343,
-          -0.4215,
+          -0.4389,
           0.0,
           0.0
         ],
-        "avg_comment_sentiment": 0.010560000000000009
+        "avg_comment_sentiment": -0.0018400000000000027
       },
       {
         "post": "I had the honor and privilege of being interviewed by TVC last night on President-elect Bola Ahmed Tinubu's historic victory, how he will run Nigeria and on Atiku and Obi. \n\nClick here for FULL TEXT of interview...\n\nhttps://\nyoutu.be/knv7tuaBudo",
@@ -821,12 +821,12 @@
         "comment_sentiments": [
           0.0,
           0.5859,
-          0.5859,
+          0.6348,
           0.0,
           -0.8442,
           0.5267
         ],
-        "avg_comment_sentiment": 0.14238333333333333
+        "avg_comment_sentiment": 0.15053333333333332
       },
       {
         "post": "The Media Team of President-elect Bola Ahmed Tinubu and members of the Tinubu/Shettima PCC held a press conference today where we responded to the fallacious assertions and absurd allegations of Atiku Abubakar and Peter Obi. Here is part of it....",
@@ -841,15 +841,15 @@
         ],
         "sentiment": 0.0,
         "comment_sentiments": [
-          0.0772,
+          0.1464,
           -0.3218,
           0.3612,
-          -0.4588,
+          -0.3132,
           0.4939,
           -0.1531,
           0.0772
         ],
-        "avg_comment_sentiment": 0.010828571428571437
+        "avg_comment_sentiment": 0.041514285714285726
       },
       {
         "post": "BREAKING: Tinubu Betrayed Nigerians, I Will Never Stand With Him — Kwankwaso\n\nRabiu Musa Kwankwaso has declared that President Bola Ahmed Tinubu shattered the hopes and trust Nigerians invested in him. He said the same people Tinubu failed will answer him with their votes in 2027",
@@ -864,11 +864,11 @@
         "comment_sentiments": [
           -0.4939,
           -0.128,
-          -0.3612,
-          0.5267,
+          -0.4024,
+          0.5185,
           0.0
         ],
-        "avg_comment_sentiment": -0.09128000000000001
+        "avg_comment_sentiment": -0.10116
       },
       {
         "post": "@atiku\n is a wicked & treacherous man, a dark & malevolent soul & an incorrigible & unscrupulous liar. His claim to have played a role in the June 12th struggle is patently false. He was amongst those that betrayed MKO Abiola and June 12th. 1/",
@@ -884,7 +884,7 @@
         ],
         "sentiment": -0.891,
         "comment_sentiments": [
-          0.7088,
+          0.3882,
           0.5267,
           0.4019,
           0.0,
@@ -893,7 +893,7 @@
           0.1531,
           -0.2177
         ],
-        "avg_comment_sentiment": 0.24937499999999999
+        "avg_comment_sentiment": 0.20929999999999999
       },
       {
         "post": "I have never seen a man that is as hopelessly delusional as \n@atiku\n. I watched his press conference & laughed. He says he is going to court & I say the sooner the better. I commend him for that. That is his right. Be rest assured that he will meet a crushing defeat there too.",
@@ -918,15 +918,15 @@
           -0.2263,
           0.0,
           0.0,
-          -0.5106,
+          -0.601,
           0.3612,
           0.0,
           0.6476,
-          -0.7506,
+          -0.7808,
           0.0,
-          -0.7946
+          -0.6222
         ],
-        "avg_comment_sentiment": -0.09565000000000001
+        "avg_comment_sentiment": -0.09133333333333334
       },
       {
         "post": "BREAKING: Tinubu Betrayed Nigerians, I Will Never Stand With Him — Kwankwaso\n\nRabiu Musa Kwankwaso has declared that President Bola Ahmed Tinubu shattered the hopes and trust Nigerians invested in him. He said the same people Tinubu failed will answer him with their votes in 2027",
@@ -941,11 +941,11 @@
         "comment_sentiments": [
           -0.4939,
           -0.128,
-          -0.3612,
-          0.5267,
+          -0.4024,
+          0.5185,
           0.0
         ],
-        "avg_comment_sentiment": -0.09128000000000001
+        "avg_comment_sentiment": -0.10116
       },
       {
         "post": "OBJ, Atiku, Obi and others, stop trying to abort the democratic process and establish an ING!",
@@ -964,9 +964,9 @@
         "sentiment": -0.3595,
         "comment_sentiments": [
           -0.8176,
-          0.2792,
+          0.4794,
           0.5719,
-          0.4144,
+          0.2437,
           0.6124,
           -0.2263,
           0.0,
@@ -974,7 +974,7 @@
           0.0,
           0.3252
         ],
-        "avg_comment_sentiment": 0.14035999999999998
+        "avg_comment_sentiment": 0.14331
       },
       {
         "post": "@atiku\n, going to court to get an injunction to restrain INEC from announcing results because u know u lost will NOT save u. We will not let u rob us of our imminent victory. APC is filled with veterans of the June 12th struggle. If u push us to another June 12th u will regret it.",
@@ -1041,7 +1041,7 @@
           0.0,
           0.3612,
           -0.8834,
-          0.0,
+          -0.113,
           0.4404,
           0.3578,
           0.4023,
@@ -1049,12 +1049,12 @@
           0.4215,
           -0.7184,
           -0.5423,
-          -0.1566,
-          0.4065,
+          -0.0598,
+          0.4662,
           0.0,
           -0.5766
         ],
-        "avg_comment_sentiment": 0.03706315789473684
+        "avg_comment_sentiment": 0.03935263157894737
       },
       {
         "post": "Obidients to Obidients: build your x account now .\n \nJust say “hello” and gain 700 mutuals here.",
@@ -1065,15 +1065,15 @@
           "Who noticed it was Tambuwal that is calming Mallam to accept Uba sani greeting? ",
           "Will you vote for this ticket come 2027?"
         ],
-        "sentiment": 0.5267,
+        "sentiment": 0.5185,
         "comment_sentiments": [
           0.0,
-          -0.3612,
+          -0.4413,
           -0.3182,
           0.7845,
           0.0
         ],
-        "avg_comment_sentiment": 0.021019999999999994
+        "avg_comment_sentiment": 0.004999999999999993
       },
       {
         "post": "As we wait for the results to be released by \n@inecnigeria\n I can tell you that it's looking good for us. \n@officialABAT\n is preparing to go to the Villa whilst \n@atiku\n is preparing to go back to Dubai. This time let's hope he stays there! #NigeriaDecides2023 #presidentialelection2023",
@@ -1088,11 +1088,11 @@
         "comment_sentiments": [
           0.0,
           -0.4278,
-          -0.1531,
+          0.1406,
           -0.6476,
-          -0.9129
+          -0.9195
         ],
-        "avg_comment_sentiment": -0.42828
+        "avg_comment_sentiment": -0.37085999999999997
       },
       {
         "post": "Today, I joined family, friends and associates of Mallam Nasir El-Rufai and the extended El-Rufai family at the Janazah (funeral prayer) of the matriarch of the family, Hajiya Umma El-Rufai. May God continue to comfort the family and all who mourn her. And may Allah grant her",
@@ -1137,8 +1137,8 @@
         "sentiment": -0.9042,
         "comment_sentiments": [
           -0.9042,
-          0.4404,
-          0.7096,
+          0.0881,
+          0.6768,
           -0.7351,
           0.0,
           -0.296,
@@ -1149,10 +1149,10 @@
           -0.5267,
           -0.9747,
           -0.2382,
-          -0.6331,
+          -0.6393,
           -0.9042
         ],
-        "avg_comment_sentiment": -0.3004866666666667
+        "avg_comment_sentiment": -0.3265733333333333
       }
     ]
   },
@@ -1176,14 +1176,14 @@
         "comment_sentiments": [
           0.0,
           0.0,
-          -0.25,
-          0.2023,
+          -0.2453,
+          0.2561,
           -0.1086,
           0.0,
           0.4402,
-          -0.5007
+          -0.5544
         ],
-        "avg_comment_sentiment": -0.027100000000000006
+        "avg_comment_sentiment": -0.026500000000000003
       },
       {
         "post": "FACT-CHECK: Did CJN Ariwoola disguise on wheelchair for secret meeting with Tinubu in London? via @thequesttimes \nhttps://\nthequesttimes.com/fact-check-did\n-cjn-ariwoola-disguise-on-wheelchair-for-secret-meeting-with-tinubu-in-london/\n…",
@@ -1197,12 +1197,12 @@
         "sentiment": -0.25,
         "comment_sentiments": [
           0.3182,
-          0.3802,
+          0.4339,
           -0.5532,
-          -0.1027,
+          -0.2121,
           0.4404
         ],
-        "avg_comment_sentiment": 0.09657999999999999
+        "avg_comment_sentiment": 0.08543999999999999
       },
       {
         "post": "US congratulates Tinubu on election victory, calls for peace",
@@ -1241,18 +1241,18 @@
         "sentiment": 0.5719,
         "comment_sentiments": [
           0.4404,
-          0.7274,
+          0.6434,
           0.0,
-          0.8074,
+          0.8216,
           -0.296,
           -0.5267,
           0.5859,
           0.7605,
-          0.6467,
+          0.6874,
           -0.3818,
           0.1007
         ],
-        "avg_comment_sentiment": 0.2604090909090909
+        "avg_comment_sentiment": 0.25776363636363636
       },
       {
         "post": "Ohanaeze hails Tinubu, calls for government of national unity",
@@ -1270,18 +1270,18 @@
         ],
         "sentiment": 0.0,
         "comment_sentiments": [
-          0.9042,
+          0.9115,
           -0.7351,
           -0.5574,
-          0.4404,
+          0.4444,
           -0.6643,
-          0.89,
+          0.892,
           -0.3527,
           -0.2263,
           -0.4019,
-          0.0516
+          0.4201
         ],
-        "avg_comment_sentiment": -0.06515
+        "avg_comment_sentiment": -0.02697
       },
       {
         "post": "The Tinubu Phenomenon - \nhttp://\nP.M.EXPRESS",
@@ -1301,10 +1301,10 @@
           0.7003,
           0.4019,
           -0.4767,
-          0.351,
+          0.513,
           0.5142
         ],
-        "avg_comment_sentiment": 0.3341142857142857
+        "avg_comment_sentiment": 0.35725714285714283
       },
       {
         "post": "EDITORIAL: Sacking Ms. Jimoh for celebrating Tinubu’s victory was the wrong move via @thequesttimes \nhttps://\nthequesttimes.com/editorial-sack\ning-ms-jimoh-for-celebrating-tinubus-victory-was-the-wrong-move/\n…",
@@ -1319,19 +1319,19 @@
           "Festus Keyamo u are the minister of labor,kindly do the needful,get her a job,she paid the price for been overly loud on social media especially after BAT stole the mandate of Peter Obi,some people take politics very personal.",
           "How can she celebrate INEC select she deserves more"
         ],
-        "sentiment": 0.1531,
+        "sentiment": 0.0274,
         "comment_sentiments": [
-          -0.2837,
+          -0.1636,
           -0.4404,
           0.34,
-          -0.5142,
+          -0.5807,
           0.6757,
           -0.1531,
-          -0.8126,
+          -0.8226,
           0.0,
           0.5719
         ],
-        "avg_comment_sentiment": -0.06848888888888889
+        "avg_comment_sentiment": -0.06364444444444445
       }
     ]
   },
@@ -1354,15 +1354,15 @@
         "sentiment": 0.0,
         "comment_sentiments": [
           -0.1764,
-          0.5574,
+          0.2599,
           0.0,
-          0.296,
+          0.39,
           0.6486,
           -0.3182,
           0.4404,
           0.7003
         ],
-        "avg_comment_sentiment": 0.2685125
+        "avg_comment_sentiment": 0.243075
       },
       {
         "post": "Well, well, well.\n\nInteresting to see how even though it is so prominently mentioned in the most important lawsuit in the entire country at the moment, Nigerian media STILL somehow managed to find a way not to mention that Bola Tinubu’s drug trafficking record is on trial.\n\nNoted",
@@ -1388,16 +1388,16 @@
           0.0,
           0.7633,
           0.69,
-          -0.1027,
+          0.0304,
           -0.3412,
-          0.0,
+          0.0981,
           0.3612,
-          0.8741,
-          0.4404,
+          0.8763,
+          0.3689,
           0.3818,
           0.1779
         ],
-        "avg_comment_sentiment": 0.22512307692307693
+        "avg_comment_sentiment": 0.23757692307692307
       },
       {
         "post": "Labour Party Makes Inroads Into NASS, Clinches Six Senate, 34 Reps Seats\n\n\nhttps://\nchannelstv.com/2023/03/04/lab\nour-party-makes-inroads-into-nass-clinches-six-senate-34-reps-seats/\n…",
@@ -1423,11 +1423,11 @@
         ],
         "sentiment": 0.4019,
         "comment_sentiments": [
-          0.6124,
+          0.6221,
           0.5859,
-          0.8402,
+          0.8322,
           0.0,
-          0.9603,
+          0.9607,
           -0.1045,
           0.927,
           0.0258,
@@ -1436,13 +1436,13 @@
           -0.2342,
           -0.0772,
           0.4767,
-          0.2243,
+          0.2426,
           0.0,
-          0.6948,
-          0.801,
-          0.128
+          0.6407,
+          0.8093,
+          0.1607
         ],
-        "avg_comment_sentiment": 0.3792111111111111
+        "avg_comment_sentiment": 0.37961666666666666
       },
       {
         "post": "Breaking News  \n\nRabiu Kwakwanso resigns from NNPP",
@@ -1458,12 +1458,12 @@
         "comment_sentiments": [
           0.4404,
           0.7003,
-          0.128,
+          0.0766,
           0.0,
           0.5859,
           -0.3612
         ],
-        "avg_comment_sentiment": 0.2489
+        "avg_comment_sentiment": 0.24033333333333332
       },
       {
         "post": "To make it obvious whose doing all this really is, the story then made a completely unrelated and unnecessary mention of my support for Peter Obi - a known political enemy of Nasir El-Rufai - describing him as a \"populist politician.\"\n\nHow was this relevant to the story?",
@@ -1479,16 +1479,16 @@
         ],
         "sentiment": -0.2023,
         "comment_sentiments": [
-          -0.4754,
-          -0.8858,
-          -0.25,
+          -0.4617,
+          -0.8817,
+          -0.2318,
           0.1779,
-          0.7269,
-          -0.6808,
+          0.7107,
+          -0.7186,
           -0.7003,
           0.3182
         ],
-        "avg_comment_sentiment": -0.2211625
+        "avg_comment_sentiment": -0.2234125
       },
       {
         "post": "The ADC now have candidates that came second , third and fourth in the last general election, tell me how Tinubu can win ?\n\nTinubu must Go",
@@ -1524,7 +1524,7 @@
           "We cannot sit and watch our mandate stolen …",
           "The court has always been in Tinubu’s pocket since he was governor. It will take a miracle for the opposition to win via the judicial system."
         ],
-        "sentiment": -0.4215,
+        "sentiment": -0.5245,
         "comment_sentiments": [
           0.2732,
           -0.1901,
@@ -1586,15 +1586,15 @@
           "Already at my polling unit",
           "It's SoroSoke o'clock"
         ],
-        "sentiment": -0.6993,
+        "sentiment": -0.7894,
         "comment_sentiments": [
           0.8271,
-          0.0,
+          -0.1496,
           -0.3182,
           0.0,
           0.0
         ],
-        "avg_comment_sentiment": 0.10177999999999998
+        "avg_comment_sentiment": 0.07186
       },
       {
         "post": "Happy birthday \n@realDonaldTrump\n Wish you more life sir",
@@ -1605,15 +1605,15 @@
           "Mr. Peter Obi live at the burial ground where hajjiya ummah the mother of Mallam Nasiru Elrufai is going to be buried may her gentle soul rest in Aljannah fridaus amen ",
           "Hey \n@grok\n what did he eat"
         ],
-        "sentiment": 0.7506,
+        "sentiment": 0.7113,
         "comment_sentiments": [
           -0.296,
-          0.128,
+          0.2013,
           0.0,
           0.4404,
           0.0
         ],
-        "avg_comment_sentiment": 0.05448000000000001
+        "avg_comment_sentiment": 0.06914000000000001
       },
       {
         "post": "An excerpt from my Talk Africa appearance a few weeks ago on \n@mychannel7tv\n where I discussed Peter Obi's presidential campaign, living under asylum protection and my new book.",
@@ -1636,9 +1636,9 @@
         "sentiment": 0.0,
         "comment_sentiments": [
           0.0,
-          0.6369,
+          0.594,
           0.0,
-          0.631,
+          0.7064,
           0.8622,
           0.4333,
           0.2732,
@@ -1650,7 +1650,7 @@
           0.3975,
           0.5719
         ],
-        "avg_comment_sentiment": 0.45722857142857143
+        "avg_comment_sentiment": 0.45955
       }
     ]
   },
@@ -1667,15 +1667,15 @@
           "No more nail driving ",
           "Kano Governor Abba Kabir Yusuf Appoints Aminu Sule Garo as New Deputy Governor\n\nKano State Governor Abba Kabir Yusuf has officially appointed Aminu Sule Garo as his new deputy, a move expected to strengthen the state’s leadership team and drive key governance initiatives.\n\nThis"
         ],
-        "sentiment": -0.0772,
+        "sentiment": -0.2046,
         "comment_sentiments": [
           0.0,
-          -0.6124,
+          -0.6602,
           -0.4023,
           -0.296,
-          0.3182
+          0.0669
         ],
-        "avg_comment_sentiment": -0.1985
+        "avg_comment_sentiment": -0.25832
       },
       {
         "post": "Banky W already decamped to PDP before Peter Obi decamped to LP. They were both at PDP at the same time. Was he suppose to decamp again. \n\nIf PDP had given Obi the ticket, wouldn’t he still be in PDP. \n\nLet’s put sentiments aside",
@@ -1706,35 +1706,35 @@
           "Banky W cannot win in PDP , Nigerians are Angry, they voted candidates they don’t even know just because they in another party . So banky needs to decamp to another credible party if he intends to win this election ",
           "The BIGGEST MISTAKE PDP & APC made was banging on and on that Obi and LP have no Structure. Well, when it was time to Vote Obi, Nigerians immediately built that Structure for LP on Ballot Papers. We voted Candidates we don't even know cos they are with Obi ~ #StructureBuilding"
         ],
-        "sentiment": 0.0,
+        "sentiment": -0.7761,
         "comment_sentiments": [
           0.6007,
-          0.3229,
+          0.4656,
           0.3818,
-          0.09,
-          0.0,
+          -0.0634,
+          -0.0332,
           0.3612,
           -0.3863,
           0.5859,
-          0.4883,
-          0.7269,
+          0.2442,
+          0.752,
           0.0,
           0.7096,
           -0.34,
           -0.296,
           0.5267,
           -0.9022,
-          0.8885,
+          0.8975,
           0.4831,
           -0.2924,
           0.25,
           0.9822,
           0.0,
-          0.7163,
-          0.4268,
-          -0.7308
+          0.723,
+          0.5733,
+          -0.8094
         ],
-        "avg_comment_sentiment": 0.22372799999999998
+        "avg_comment_sentiment": 0.216556
       },
       {
         "post": "OMG  … a true miracle, three baby hippos just born!",
@@ -1789,7 +1789,7 @@
           "Rare fruits only found in Japan",
           "What is this?"
         ],
-        "sentiment": 0.0,
+        "sentiment": -0.1903,
         "comment_sentiments": [
           0.5859,
           0.0,
@@ -1817,12 +1817,12 @@
         "sentiment": 0.0,
         "comment_sentiments": [
           -0.5,
-          -0.0772,
+          -0.2046,
           0.0,
-          -0.6124,
+          -0.6602,
           -0.4023
         ],
-        "avg_comment_sentiment": -0.31838
+        "avg_comment_sentiment": -0.35342
       },
       {
         "post": "This is not a rally yet, \n@atiku\n attended a wedding and this crowd came to show support.",
@@ -1838,16 +1838,16 @@
         ],
         "sentiment": 0.4019,
         "comment_sentiments": [
-          0.3903,
+          0.4109,
           0.3182,
           -0.7603,
           0.0,
           -0.6369,
           0.6157,
           0.7943,
-          -0.25
+          -0.4837
         ],
-        "avg_comment_sentiment": 0.0589125
+        "avg_comment_sentiment": 0.032275
       },
       {
         "post": "Again today in his emilokan rally he said Atiku was the governor of Anambra State. This is serious oh. Whilst his supporters are trying to give us 10 reasons why Nigerians should vote him, he is daily giving  Nigerians 1000 reasons why they shouldn’t",
@@ -1875,26 +1875,26 @@
         "sentiment": 0.6124,
         "comment_sentiments": [
           0.8361,
-          0.25,
+          -0.1537,
           0.0,
           -0.8914,
           0.0,
           0.0,
-          0.0,
+          0.0981,
           0.0,
           0.8225,
           0.4019,
           -0.296,
           -0.8777,
           0.4588,
-          -0.5562,
-          -0.2905,
+          -0.4956,
+          0.3269,
           -0.3818,
           0.4576,
-          -0.4019,
-          0.1983
+          -0.477,
+          -0.1048
         ],
-        "avg_comment_sentiment": -0.014226315789473684
+        "avg_comment_sentiment": -0.014531578947368418
       },
       {
         "post": "Watching the Arise news Town Hall, clearly one man stands out as Presidential; Atiku Abubakar. Kudos to Obi and  Kwankwaso who are both trying. But there is one candidate who  has traveled out to a town hall different from Bala blu, blu blu, bla ba",
@@ -1911,17 +1911,17 @@
         ],
         "sentiment": 0.4588,
         "comment_sentiments": [
-          0.0,
+          -0.2941,
           -0.743,
           0.8834,
           0.0,
-          0.0258,
+          -0.5079,
           0.4404,
           -0.5664,
           0.8732,
           -0.4708
         ],
-        "avg_comment_sentiment": 0.04917777777777777
+        "avg_comment_sentiment": -0.042800000000000005
       },
       {
         "post": "Atiku is coming. Take this to the bank",
@@ -1968,14 +1968,14 @@
           -0.7345,
           -0.8708,
           0.4215,
-          0.021,
+          0.3748,
           0.0,
           0.0,
           0.0,
           -0.7096,
           0.0
         ],
-        "avg_comment_sentiment": -0.20804444444444445
+        "avg_comment_sentiment": -0.16873333333333335
       },
       {
         "post": "Ilorin, we are here. Atiku/Okowa 2023",
@@ -1998,21 +1998,21 @@
         "sentiment": 0.0,
         "comment_sentiments": [
           0.0,
-          -0.5949,
-          -0.4466,
+          -0.6377,
+          -0.2169,
           0.0,
           0.7184,
-          -0.296,
-          0.9455,
+          -0.2117,
+          0.9285,
           0.4767,
           0.0,
           0.0,
           0.4588,
-          0.8942,
-          0.0772,
+          0.8949,
+          -0.2244,
           -0.7506
         ],
-        "avg_comment_sentiment": 0.10590714285714287
+        "avg_comment_sentiment": 0.10257142857142856
       },
       {
         "post": "Keyamo’s Suit, An Embarrassment To The Legal Profession- Atiku Campaign \n\n \nhttps://\nindependent.ng/keyamos-suit-a\nn-embarrassment-to-the-legal-profession-atiku-campaign/\n…",
@@ -2043,11 +2043,11 @@
         ],
         "sentiment": -0.34,
         "comment_sentiments": [
-          -0.6771,
-          -0.3765,
+          -0.8848,
+          -0.5812,
           0.7747,
           -0.4927,
-          -0.296,
+          -0.1925,
           -0.296,
           0.1027,
           -0.4404,
@@ -2055,19 +2055,19 @@
           0.128,
           -0.0772,
           -0.025,
-          -0.6908,
+          -0.6934,
           0.1531,
           0.0,
           -0.8248,
-          0.1027,
+          0.2877,
           0.1531,
-          -0.2462,
+          0.0928,
           0.2023,
           0.0,
           0.0,
           0.0
         ],
-        "avg_comment_sentiment": -0.11121304347826087
+        "avg_comment_sentiment": -0.10197391304347826
       },
       {
         "post": "Wait for the end\nNature is full of surprises! ",
@@ -2142,13 +2142,13 @@
           0.0,
           0.6463,
           0.0,
+          0.1593,
           0.0,
+          -0.0875,
           0.0,
-          0.0,
-          0.0,
-          0.34
+          0.4179
         ],
-        "avg_comment_sentiment": 0.12509285714285714
+        "avg_comment_sentiment": 0.1357857142857143
       },
       {
         "post": "\"The enemy of your enemies is your friend\"\n\nWe don't want Atiku, we don't want Atiku, that's how we landed with Buhari.\n\nWe don't want Atiku, we don't want Atiku, we landed with Tinubu.\n\nDo we really want to dislodge Tinubu or do you want to win social media moral election?",
@@ -2197,22 +2197,22 @@
         "sentiment": 0.0,
         "comment_sentiments": [
           0.0,
-          -0.5949,
-          -0.4466,
+          -0.6377,
+          -0.2169,
           0.0,
           0.7184,
-          -0.296,
-          0.9455,
+          -0.2117,
+          0.9285,
           0.4767,
           0.0,
           0.0,
           0.4588,
-          0.8942,
-          0.0772,
+          0.8949,
+          -0.2244,
           -0.7506,
           0.0
         ],
-        "avg_comment_sentiment": 0.09884666666666668
+        "avg_comment_sentiment": 0.09573333333333332
       },
       {
         "post": "So, is this a burger??",
@@ -2238,12 +2238,12 @@
           -0.5777,
           -0.3818,
           0.8316,
-          -0.5574,
+          -0.6046,
           0.0,
           -0.6523,
-          0.0
+          -0.0522
         ],
-        "avg_comment_sentiment": -0.15872727272727272
+        "avg_comment_sentiment": -0.16776363636363636
       },
       {
         "post": "A Belgian Malinois displaying elite athletic skills",
@@ -2266,15 +2266,15 @@
           0.1027,
           0.0,
           -0.3071,
-          -0.5574,
+          -0.6046,
           0.6808,
           0.5894,
           0.0,
-          0.0,
+          0.0762,
           0.0,
           0.5499
         ],
-        "avg_comment_sentiment": 0.09620909090909091
+        "avg_comment_sentiment": 0.09884545454545454
       },
       {
         "post": "Atiku Abubakar, the Presidential candidate of PDP alongside his team in Paris, France today in a chat with foreign media.",
@@ -2289,19 +2289,19 @@
           "I hope they have PVC's.\n\nLet him go to America atleast the United Nations is there. ",
           "Alhaji Kojoli Adimeru. Waziri Yaoundé.\n\nNo be Mezu be that in the picture? \n\nHe also smuggled Kojoli enter yankee in 2019.\n\nOTOGE pro max is inevitable."
         ],
-        "sentiment": 0.0,
+        "sentiment": -0.2941,
         "comment_sentiments": [
-          0.6486,
+          0.6572,
           0.0,
-          0.0258,
+          -0.1657,
           -0.3254,
           0.0,
-          0.2136,
+          -0.0449,
           0.2023,
           0.6908,
-          -0.5719
+          -0.6071
         ],
-        "avg_comment_sentiment": 0.0982
+        "avg_comment_sentiment": 0.04524444444444445
       },
       {
         "post": "Anyone following political trends in Nigeria must have observed that water is finding  level. 1. It is becoming clearer  to Peter Obi that he is not ready at least for now.   2. Asiwaju is loosing  grounds by the comedy skits 3. Despite…Atiku is waxing stronger",
@@ -2319,16 +2319,16 @@
         "sentiment": 0.457,
         "comment_sentiments": [
           -0.6808,
-          0.8979,
+          0.8026,
           0.7506,
           0.0,
           0.2686,
           0.3612,
-          -0.1779,
+          -0.0194,
           -0.6901,
-          0.5719
+          0.3629
         ],
-        "avg_comment_sentiment": 0.1446
+        "avg_comment_sentiment": 0.1284
       },
       {
         "post": "Bwala Shades LP, APC, Says Atiku Will Win With Margin Not Less Than Six ... \nhttps://\nyoutu.be/oekWNxY2qaw via \n@YouTube",
@@ -2347,19 +2347,19 @@
         ],
         "sentiment": 0.5859,
         "comment_sentiments": [
-          0.1531,
+          0.3648,
           -0.8217,
           0.4574,
           0.0,
-          -0.7845,
+          -0.7411,
           -0.765,
           0.0,
-          -0.4215,
+          -0.5361,
           0.5574,
           0.6705,
           0.0
         ],
-        "avg_comment_sentiment": -0.08675454545454545
+        "avg_comment_sentiment": -0.07398181818181819
       },
       {
         "post": "PDP Presidential Campaign Spokesman, Daniel Bwala Dissects Atiku's Manif... \nhttps://\nyoutu.be/-4h8VxKC9lg via \n@YouTube",
@@ -2370,15 +2370,15 @@
           "Seriously Only God Will Bless And Rewards You Handsomely. Very Interesting Interview. I'm Very Proud Of You My OGA Bwala Daniel",
           "Dissecting ko dementia ni "
         ],
-        "sentiment": 0.0,
+        "sentiment": -0.2941,
         "comment_sentiments": [
           0.0,
           0.4019,
-          -0.7103,
+          -0.7964,
           0.9391,
           0.0
         ],
-        "avg_comment_sentiment": 0.12614
+        "avg_comment_sentiment": 0.10891999999999999
       },
       {
         "post": "Alleged Money Laundering: PDP Claims Atiku Is Being Blackmailed As APC D... \nhttps://\nyoutu.be/sXW3wdLjsgM via \n@YouTube",
@@ -2392,18 +2392,18 @@
           "PDP is the worse opposition party,who's their publicity secretary?I only noticed the work of publicity secretary during Lia Mohamed tenure as he knows his Job very well,David hundeyin gave PDP clean record of Tinubu drug deal with enough evidence,but they choosed to over look it",
           "@BwalaDaniel\n see another Tinubu's $42M corruption case last year June nobody hear about it."
         ],
-        "sentiment": 0.0,
+        "sentiment": -0.2941,
         "comment_sentiments": [
           0.0,
-          0.8338,
+          0.8791,
           -0.5664,
           0.0,
-          0.3612,
-          0.0,
-          -0.1027,
+          0.3344,
+          -0.2941,
+          -0.5836,
           0.0
         ],
-        "avg_comment_sentiment": 0.0657375
+        "avg_comment_sentiment": -0.028825000000000003
       },
       {
         "post": "Thank you \n@GEJonathan\n for your endorsement of \n@atiku\n and \n@IAOkowa\n. The support has never been in doubt. You are a statesman and truly a leader with humility. We move",
@@ -2424,25 +2424,25 @@
           "GEJ never Endorsed Atiku stop lying",
           "Don't be decived by what you are saying,GEJ didn't endorsed your candidate,stop lying to yourself."
         ],
-        "sentiment": 0.8888,
+        "sentiment": 0.8755,
         "comment_sentiments": [
-          -0.808,
-          -0.3887,
+          -0.8592,
+          -0.5894,
           0.128,
           0.2023,
-          -0.1531,
-          -0.296,
+          -0.4199,
+          0.0432,
           0.4585,
           -0.7672,
           0.5994,
           0.0,
           -0.2695,
-          0.8438,
+          0.8762,
           0.0,
           -0.5027,
           -0.6298
         ],
-        "avg_comment_sentiment": -0.10553333333333333
+        "avg_comment_sentiment": -0.11534
       },
       {
         "post": "Atiku is coming. Take this to the bank",
@@ -2476,16 +2476,16 @@
           0.0,
           0.0,
           0.0,
+          0.1593,
+          0.0,
+          -0.0875,
           0.0,
           0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.34,
+          0.4179,
           -0.3182,
           0.0
         ],
-        "avg_comment_sentiment": 0.0843
+        "avg_comment_sentiment": 0.09310588235294118
       },
       {
         "post": "Just when i thought i've seen it all ",
@@ -2502,9 +2502,9 @@
           0.4588,
           -0.0516,
           -0.3818,
-          0.2263
+          0.3522
         ],
-        "avg_comment_sentiment": 0.05034000000000001
+        "avg_comment_sentiment": 0.07552
       },
       {
         "post": "''Atiku  Abubakar  is ready to engage Nigerians on matters ahead of us''... \nhttps://\nyoutu.be/xeEzMyC_qP8 via \n@YouTube",
@@ -2537,11 +2537,11 @@
           0.1295,
           0.0,
           0.34,
-          -0.6249,
+          -0.6766,
           -0.5106,
           -0.8625,
           0.5859,
-          0.9485,
+          0.9272,
           -0.7686,
           0.6641,
           0.504,
@@ -2549,9 +2549,9 @@
           0.0,
           0.4767,
           0.8481,
-          0.0747
+          0.0944
         ],
-        "avg_comment_sentiment": -0.027942105263157897
+        "avg_comment_sentiment": -0.030747368421052634
       },
       {
         "post": "Ilorin, we are here. Atiku/Okowa 2023",
@@ -2574,21 +2574,21 @@
         "sentiment": 0.0,
         "comment_sentiments": [
           0.0,
-          -0.5949,
-          -0.4466,
+          -0.6377,
+          -0.2169,
           0.0,
           0.7184,
-          -0.296,
-          0.9455,
+          -0.2117,
+          0.9285,
           0.4767,
           0.0,
           0.0,
           0.4588,
-          0.8942,
-          0.0772,
+          0.8949,
+          -0.2244,
           -0.7506
         ],
-        "avg_comment_sentiment": 0.10590714285714287
+        "avg_comment_sentiment": 0.10257142857142856
       },
       {
         "post": "This is Ilorin, Kwara State. Atiku/Okowa 2023",
@@ -2620,11 +2620,11 @@
         ],
         "sentiment": 0.0,
         "comment_sentiments": [
+          0.0108,
           0.0,
+          -0.9334,
           0.0,
-          -0.9166,
-          0.0,
-          0.3818,
+          0.4756,
           0.0,
           -0.4019,
           0.0,
@@ -2634,18 +2634,18 @@
           0.3612,
           -0.4019,
           0.0629,
-          0.4404,
+          0.3413,
           -0.2263,
           0.6597,
           0.0,
-          0.3182,
+          0.335,
           0.0511,
+          -0.3549,
           0.0,
           0.0,
-          0.0,
-          0.0
+          0.0929
         ],
-        "avg_comment_sentiment": -0.008724999999999998
+        "avg_comment_sentiment": -0.019412499999999996
       },
       {
         "post": "Join me as we support the Atiku/Okowa presidency",
@@ -2687,24 +2687,24 @@
           -0.5423,
           0.765,
           0.5994,
-          -0.7882,
+          -0.8752,
           0.0,
           0.4515,
           0.2732,
-          0.0,
+          0.0199,
           0.8658,
           0.4019,
-          0.2232,
+          0.075,
           0.0,
           0.0,
           -0.7184,
-          -0.572,
-          0.8357,
+          -0.7781,
+          0.5351,
           -0.25,
-          0.5267,
-          -0.6848
+          0.5834,
+          -0.7803
         ],
-        "avg_comment_sentiment": 0.125232
+        "avg_comment_sentiment": 0.09480000000000001
       },
       {
         "post": "Ilorin, we are here. Atiku/Okowa 2023",
@@ -2728,22 +2728,22 @@
         "sentiment": 0.0,
         "comment_sentiments": [
           0.0,
-          -0.5949,
-          -0.4466,
+          -0.6377,
+          -0.2169,
           0.0,
           0.7184,
-          -0.296,
-          0.9455,
+          -0.2117,
+          0.9285,
           0.4767,
           0.0,
           0.0,
           0.4588,
-          0.8942,
-          0.0772,
+          0.8949,
+          -0.2244,
           -0.7506,
           0.0
         ],
-        "avg_comment_sentiment": 0.09884666666666668
+        "avg_comment_sentiment": 0.09573333333333332
       },
       {
         "post": "Atiku is coming. Take this to the bank",
@@ -2777,16 +2777,16 @@
           0.0,
           0.0,
           0.0,
+          0.1593,
+          0.0,
+          -0.0875,
           0.0,
           0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.34,
+          0.4179,
           -0.3182,
           0.0
         ],
-        "avg_comment_sentiment": 0.0843
+        "avg_comment_sentiment": 0.09310588235294118
       }
     ]
   },
@@ -2809,11 +2809,11 @@
           0.0,
           0.296,
           0.296,
-          -0.2263,
+          -0.1537,
           0.784,
           0.0
         ],
-        "avg_comment_sentiment": 0.19161666666666666
+        "avg_comment_sentiment": 0.20371666666666666
       },
       {
         "post": "I have seen some ask how can Tinubu be rushed to hospital in France & still meet with the CJN in England? It’s possible. When they were rushing him in Paris, he requested the ambulance head to London for a quick meeting before it returned to Paris to continue the emergency.",
@@ -2847,14 +2847,14 @@
         ],
         "sentiment": -0.3818,
         "comment_sentiments": [
-          0.4215,
-          0.3134,
-          -0.34,
+          -0.2701,
+          0.4869,
+          -0.5718,
           0.1531,
-          0.0,
+          0.3613,
           0.0572,
           0.9565,
-          -0.25,
+          -0.0609,
           0.3612,
           0.0,
           0.128,
@@ -2863,7 +2863,7 @@
           -0.34,
           0.0,
           0.0,
-          0.7783,
+          0.5725,
           -0.4019,
           0.8542,
           0.8192,
@@ -2871,10 +2871,10 @@
           -0.5477,
           0.2732,
           0.0,
-          0.4215,
+          -0.0029,
           0.4576
         ],
-        "avg_comment_sentiment": 0.16346923076923078
+        "avg_comment_sentiment": 0.13155769230769232
       },
       {
         "post": "“Nigeria’s 2023 Presidential Elections: Bola Tinubu, Peter Obi and Chris Imumolen” on ⁦\n@pciforpresident\n⁩\n\nhttps://\nlink.medium.com/6oYP61V5hwb",
@@ -2891,13 +2891,13 @@
         "comment_sentiments": [
           0.0,
           0.3182,
-          0.7579,
+          0.6506,
           0.0,
           -0.4939,
           -0.8481,
           0.4019
         ],
-        "avg_comment_sentiment": 0.01942857142857143
+        "avg_comment_sentiment": 0.0040999999999999925
       },
       {
         "post": "OMG  … a true miracle, three baby hippos just born!",
@@ -2932,7 +2932,7 @@
           "Bunlar kesin lazım olur kaydedin dursun ",
           "Rare fruits only found in Japan"
         ],
-        "sentiment": 0.0,
+        "sentiment": -0.1903,
         "comment_sentiments": [
           0.5859,
           0.0,
@@ -2959,10 +2959,10 @@
           0.8779,
           0.5994,
           0.0,
-          0.4215,
+          -0.0762,
           0.0
         ],
-        "avg_comment_sentiment": 0.36200000000000004
+        "avg_comment_sentiment": 0.27905
       },
       {
         "post": "Allah, the Creator of all things.",
@@ -3002,13 +3002,13 @@
         "comment_sentiments": [
           0.0,
           0.3182,
-          0.7579,
+          0.6506,
           0.0,
           -0.4939,
           -0.8481,
           0.4019
         ],
-        "avg_comment_sentiment": 0.01942857142857143
+        "avg_comment_sentiment": 0.0040999999999999925
       },
       {
         "post": "Sincerely, I understand those who believe Tinubu was rushed to a hospital in Paris. I also understand those who believe he met with the CJN Ariwoola in London. Our biases make us believe what aligns. But, those who believe both info are true, what’s going on in your head?",
@@ -3041,12 +3041,12 @@
         ],
         "sentiment": 0.6956,
         "comment_sentiments": [
-          0.1154,
+          0.3019,
           -0.7101,
           -0.6124,
           -0.4767,
           -0.4767,
-          0.0,
+          0.0981,
           -0.6249,
           -0.4215,
           -0.3597,
@@ -3055,7 +3055,7 @@
           0.0,
           0.0,
           -0.1027,
-          0.0,
+          0.201,
           0.0,
           0.0,
           0.7783,
@@ -3067,7 +3067,7 @@
           0.5267,
           0.0
         ],
-        "avg_comment_sentiment": -0.147236
+        "avg_comment_sentiment": -0.127812
       },
       {
         "post": "Video shows the rare moment a crab undergoes ecdysis as it sheds its exoskeleton to grow",
@@ -3148,29 +3148,29 @@
           0.0,
           -0.5242,
           0.6662,
-          0.9559,
+          0.9365,
           -0.7778,
           -0.2263,
           0.1779,
           0.0,
           -0.2057,
-          -0.3451,
-          -0.6776,
+          -0.1435,
+          -0.7773,
           -0.34,
-          -0.1022,
-          0.0,
+          -0.2244,
+          0.1082,
           0.5106,
           0.4588,
           0.0,
           0.7845,
           0.7964,
           0.0,
-          -0.4767,
+          -0.3939,
           0.1027,
           0.0,
           -0.3818
         ],
-        "avg_comment_sentiment": 0.016483333333333332
+        "avg_comment_sentiment": 0.022787500000000002
       },
       {
         "post": "The Muslim-Muslim ticket came at a cost but in judgment and decision making in a high stake game, you trade some battles to win the war. Tinubu wouldn’t have had a path to the presidency had he run with a Christian. Whoever says otherwise is sincerely ignorant or chose to be.",
@@ -3202,12 +3202,12 @@
         ],
         "sentiment": -0.2617,
         "comment_sentiments": [
-          0.2732,
+          -0.0237,
           0.0,
-          -0.4588,
+          -0.5414,
           0.5267,
-          -0.4215,
-          0.0,
+          -0.6113,
+          0.2388,
           0.3744,
           0.1027,
           -0.6747,
@@ -3216,18 +3216,18 @@
           -0.0026,
           -0.6124,
           0.3182,
-          0.4195,
+          0.3174,
           0.5106,
-          0.0,
-          0.7574,
+          0.0943,
+          0.7876,
           0.6917,
           0.3612,
           0.0,
-          -0.5499,
-          0.8622,
+          -0.4777,
+          0.8126,
           0.9397
         ],
-        "avg_comment_sentiment": 0.14918333333333333
+        "avg_comment_sentiment": 0.1372875
       },
       {
         "post": "In the #MannKiBaat programme of April 2022, I spoke about the significance of the Madhavpur Mela and its importance in our culture. Do listen…",
@@ -3243,12 +3243,12 @@
         "comment_sentiments": [
           0.7845,
           -0.296,
-          -0.0772,
+          -0.2046,
           0.0,
           0.0,
           0.0
         ],
-        "avg_comment_sentiment": 0.06855
+        "avg_comment_sentiment": 0.04731666666666667
       },
       {
         "post": "$2 Billion Cruise Ship “Icon of the Seas” Spotted in Miami as World’s Largest Ever Built Since Titanic Era",
@@ -3261,7 +3261,7 @@
           "The friend of my enemy if my enemy  the enemy of my enemy is my friend.",
           "Between Obasanjo and Wole Soyinka\n\nBoth were at Lisabi Festival in Abeokuta.\n\nThe way Baba Iyabo called him. \n\nSoyinka could not match his energy."
         ],
-        "sentiment": 0.0,
+        "sentiment": 0.1519,
         "comment_sentiments": [
           0.0,
           -0.2103,
@@ -3292,9 +3292,9 @@
           0.7454,
           0.2732,
           0.0,
-          0.0
+          0.0981
         ],
-        "avg_comment_sentiment": 0.40904285714285715
+        "avg_comment_sentiment": 0.42305714285714285
       },
       {
         "post": "A Belgian Malinois displaying elite athletic skills",
@@ -3313,11 +3313,11 @@
           0.1027,
           0.0,
           -0.3071,
-          -0.5574,
+          -0.6046,
           0.5894,
           0.0
         ],
-        "avg_comment_sentiment": -0.02462857142857142
+        "avg_comment_sentiment": -0.031371428571428564
       },
       {
         "post": "This young man has educated the biggest Obingo attention seeker. \n@siccof\n \nNo matter what you people gather to say about President \n@officialABAT\n he will be victorious. God bless Nigeria \nVote president Tinubu",
@@ -3333,14 +3333,14 @@
         "sentiment": 0.5894,
         "comment_sentiments": [
           0.0,
-          0.0,
+          0.0762,
           0.0,
           0.5499,
           -0.1027,
           0.5719,
           -0.3612
         ],
-        "avg_comment_sentiment": 0.0939857142857143
+        "avg_comment_sentiment": 0.10487142857142857
       },
       {
         "post": "Nigeria’s changing political firmament: 3 major political parties? Atiku’s last foray? What LP must do to crack the north? President-elect Tinubu’s inevitable headaches? etc \nhttps://\nomojuwa.medium.com/nigeria-decide\ns-a-few-perspectives-c7a687039bd5\n…",
@@ -3361,9 +3361,9 @@
           0.7454,
           0.2732,
           0.0,
-          0.0
+          0.0981
         ],
-        "avg_comment_sentiment": 0.40904285714285715
+        "avg_comment_sentiment": 0.42305714285714285
       },
       {
         "post": "What do you think of this person's construction work?",
@@ -3398,14 +3398,14 @@
         "sentiment": -0.3612,
         "comment_sentiments": [
           0.5719,
-          -0.3612,
+          -0.4413,
           -0.3612,
           0.0,
           0.7096,
           0.8256,
-          -0.5106
+          -0.4328
         ],
-        "avg_comment_sentiment": 0.12487142857142855
+        "avg_comment_sentiment": 0.12454285714285714
       },
       {
         "post": "The Scorpion King .\n\n",
@@ -3453,33 +3453,33 @@
           "Boss you have a valid point, another interpretation to these numbers shows that we have 12,742,244 million Nigerians that don’t want Apc Government. Which would have been Pdp best shot to Presidency but they goofed.",
           "Well, if that is the case, I tell you the narrative will change. People who voted for OBI may not vote for PDP"
         ],
-        "sentiment": 0.5859,
+        "sentiment": 0.3835,
         "comment_sentiments": [
-          -0.34,
+          -0.5562,
           -0.6105,
           -0.0258,
           0.5204,
-          -0.6348,
-          0.3331,
-          0.0,
+          -0.7269,
+          0.0454,
+          -0.0308,
           0.264,
-          0.7269,
+          0.6005,
           0.1027,
-          0.4678,
-          -0.0572,
-          0.0,
+          0.4254,
+          -0.4245,
+          0.2836,
           -0.7059,
           0.0,
           0.0964,
           -0.9227,
-          -0.5526,
-          0.1027,
-          -0.5329,
+          -0.3061,
+          -0.2003,
+          -0.6839,
           -0.4019,
-          0.4118,
-          0.2732
+          0.2836,
+          0.4555
         ],
-        "avg_comment_sentiment": -0.06457826086956522
+        "avg_comment_sentiment": -0.1094782608695652
       }
     ]
   },
@@ -3500,15 +3500,15 @@
         ],
         "sentiment": 0.0,
         "comment_sentiments": [
-          0.128,
+          0.1538,
           0.0,
           0.25,
           -0.3612,
-          0.9081,
+          0.5905,
           0.0,
           0.0
         ],
-        "avg_comment_sentiment": 0.13212857142857143
+        "avg_comment_sentiment": 0.09044285714285714
       },
       {
         "post": "Should I have mentioned other people's experiences? I lived through Tinubu's government, and I personally can talk about what I saw and know. Those are my reasons for supporting him.",
@@ -3540,22 +3540,22 @@
         "sentiment": 0.4404,
         "comment_sentiments": [
           0.0,
-          -0.25,
+          0.0211,
           0.9455,
-          0.3182,
+          0.335,
           0.0,
           -0.7003,
           0.5499,
           0.8678,
           0.4404,
           0.5261,
-          0.3455,
+          0.0629,
           0.0,
           0.3182,
           -0.8442,
-          0.9274,
+          0.9346,
           0.4434,
-          -0.9025,
+          -0.8915,
           0.0,
           0.6458,
           0.0,
@@ -3563,7 +3563,7 @@
           0.4588,
           0.25
         ],
-        "avg_comment_sentiment": 0.17582608695652177
+        "avg_comment_sentiment": 0.1768478260869565
       },
       {
         "post": "Your head is there. You might be able to educate these young ones, the development the Tinubu administration brought to this axis.",
@@ -3586,15 +3586,15 @@
           0.0,
           0.3612,
           0.4019,
-          0.296,
-          0.0762,
-          0.2235,
+          0.2827,
+          -0.1267,
+          0.1779,
           0.0,
           -0.8645,
           0.4404,
           0.0
         ],
-        "avg_comment_sentiment": 0.10554545454545455
+        "avg_comment_sentiment": 0.08174545454545455
       },
       {
         "post": "Once in a while you should try operating a CNC machine.",
@@ -3611,7 +3611,7 @@
         "sentiment": 0.0,
         "comment_sentiments": [
           0.658,
-          -0.4404,
+          -0.7181,
           0.0,
           0.0,
           -0.0772,
@@ -3619,7 +3619,7 @@
           0.5777,
           0.3182
         ],
-        "avg_comment_sentiment": 0.1295375
+        "avg_comment_sentiment": 0.094825
       },
       {
         "post": "U people don't even have 50 million Nigerians vote for you, and yet, you want to claim the destiny of 240 million. Is it that those who voted Tinubu, Atiku, and Kwankwanso are not part of Nigeria that you want to force our destiny into Obi's hand? Asiere lopo ju ninu yin. \nhttps://\nt.co/OUTiEFXAxC",
@@ -3657,7 +3657,7 @@
           0.7469,
           0.6705,
           -0.8309,
-          0.3919,
+          0.5555,
           -0.8199,
           0.1702,
           0.0,
@@ -3667,12 +3667,12 @@
           0.1027,
           -0.4751,
           0.8279,
-          0.8402,
+          0.8233,
           -0.4404,
-          0.0,
+          0.1934,
           0.1122
         ],
-        "avg_comment_sentiment": 0.10925454545454545
+        "avg_comment_sentiment": 0.12471363636363636
       },
       {
         "post": "The Chinese secret method:",
@@ -3710,11 +3710,11 @@
           0.296,
           0.5106,
           0.0,
-          0.6113,
+          0.5864,
           0.0,
           0.6369
         ],
-        "avg_comment_sentiment": 0.3424666666666667
+        "avg_comment_sentiment": 0.33831666666666665
       },
       {
         "post": "The Chinese secret method:",
@@ -3760,19 +3760,19 @@
           0.4588,
           0.0,
           0.8139,
-          -0.1045,
+          -0.3409,
           -0.0772,
           0.4019,
-          0.3182,
-          0.8328,
+          0.4062,
+          0.8091,
           -0.5267,
           0.4939,
           -0.4215,
-          -0.6597,
+          -0.6948,
           0.0,
           0.0
         ],
-        "avg_comment_sentiment": 0.10927857142857143
+        "avg_comment_sentiment": 0.09447857142857143
       },
       {
         "post": "Happy Birthday to ASIWAJU BOLA AHMED TINUBU, President-Elect Of The Federal Republic Of Nigeria. Igba yin a san wa o.",
@@ -3792,20 +3792,20 @@
         ],
         "sentiment": 0.5719,
         "comment_sentiments": [
-          0.3213,
+          0.4992,
           -0.765,
           0.3919,
           0.0,
           0.2732,
-          0.0708,
+          0.1862,
           0.0,
           0.7783,
+          0.0981,
           0.0,
-          0.0,
-          0.0,
+          -0.0265,
           0.0
         ],
-        "avg_comment_sentiment": 0.08920833333333333
+        "avg_comment_sentiment": 0.11961666666666666
       },
       {
         "post": "Happy Birthday to ASIWAJU BOLA AHMED TINUBU, President-Elect Of The Federal Republic Of Nigeria. Igba yin a san wa o.",
@@ -3825,20 +3825,20 @@
         ],
         "sentiment": 0.5719,
         "comment_sentiments": [
-          0.3213,
+          0.4992,
           -0.765,
           0.3919,
           0.0,
           0.2732,
-          0.0708,
+          0.1862,
           0.0,
           0.7783,
+          0.0981,
           0.0,
-          0.0,
-          0.0,
+          -0.0265,
           0.0
         ],
-        "avg_comment_sentiment": 0.08920833333333333
+        "avg_comment_sentiment": 0.11961666666666666
       },
       {
         "post": "If some people can boldly say what I said here, I will vote for their candidate. My name is SEYILAW, and I am proudly supporting ASIWAJU BOLA AHMED TINUBU.  \nhttps://\nx.com/PeterPsquare/s\n/PeterPsquare/status/1627798242879578112\n…",
@@ -3863,11 +3863,11 @@
           "Bro you came late... We've ran out of giving clout... We have made many corny people famous. Why did you wait this long... Carry your 1 vote dey go... ",
           "You Cannot Liberate A Slave Who Has Found Comfort in his Captivity"
         ],
-        "sentiment": 0.8402,
+        "sentiment": 0.8433,
         "comment_sentiments": [
           0.0,
           0.0,
-          0.4404,
+          0.5807,
           -0.2263,
           0.3612,
           0.6908,
@@ -3876,16 +3876,16 @@
           -0.1477,
           0.1685,
           0.8402,
-          0.2973,
-          0.3954,
-          -0.3182,
+          0.0914,
+          0.7465,
+          -0.3011,
           0.0,
           -0.8949,
           0.7003,
-          0.34,
+          0.4945,
           0.3612
         ],
-        "avg_comment_sentiment": 0.18051052631578948
+        "avg_comment_sentiment": 0.2045684210526316
       },
       {
         "post": "Green screen magic.",
@@ -3900,15 +3900,15 @@
         ],
         "sentiment": 0.0,
         "comment_sentiments": [
-          0.0,
+          0.2465,
           0.7717,
-          0.1027,
+          -0.4011,
           -0.34,
           0.2943,
-          0.0,
+          -0.0484,
           -0.3818
         ],
-        "avg_comment_sentiment": 0.06384285714285716
+        "avg_comment_sentiment": 0.02017142857142858
       },
       {
         "post": "The Starship factory is stunning",
@@ -3926,12 +3926,12 @@
           -0.3612,
           0.5994,
           0.0,
-          0.0,
+          -0.1881,
           0.5106,
           0.1779,
           0.8316
         ],
-        "avg_comment_sentiment": 0.2511857142857143
+        "avg_comment_sentiment": 0.22431428571428572
       },
       {
         "post": "Caught on camera unexpected rescue at water edge",
@@ -3949,14 +3949,14 @@
         "comment_sentiments": [
           0.1779,
           0.8316,
-          -0.3612,
+          -0.4024,
           -0.5362,
           0.7096,
           0.0,
           0.2942,
           0.2023
         ],
-        "avg_comment_sentiment": 0.164775
+        "avg_comment_sentiment": 0.15962500000000002
       },
       {
         "post": "Several people lost their lives during 2023 Kano State governorship elections due to political violence between Ganduje & Kwankwaso supporters. The Kwankwaso supporters who lost their lives d!€d because they wanted Abba to win because he was with Kwankwaso. The Ganduje",
@@ -3974,12 +3974,12 @@
           0.2023,
           -0.8313,
           0.8747,
-          0.3612,
+          0.5012,
           -0.4019,
           0.7398,
           -0.7579
         ],
-        "avg_comment_sentiment": 0.026700000000000005
+        "avg_comment_sentiment": 0.0467
       },
       {
         "post": "Allah created whale milk with about 50% fat content; because it is so dense, it doesn’t mix with water, allowing the baby whale to feed easily even in the open sea. Indeed, Allah is the Most Wise in His creation.",
@@ -3996,11 +3996,11 @@
           0.2732,
           0.4019,
           0.4648,
-          -0.701,
+          -0.718,
           0.4939,
           0.7992
         ],
-        "avg_comment_sentiment": 0.2886666666666667
+        "avg_comment_sentiment": 0.28583333333333333
       },
       {
         "post": "PUBLIC PETITION\nThe return match is always sweet.\nThe adherents of Isese will no longer tolerate disrespect, desecration, or disregard for our sacred traditions and ancestral heritage. We are peaceful people, but we are not silent, and we are certainly not weak.\nWe have coexisted",
@@ -4015,11 +4015,11 @@
         "comment_sentiments": [
           -0.7579,
           0.7096,
-          0.0,
+          -0.0459,
           0.0,
           0.0
         ],
-        "avg_comment_sentiment": -0.009660000000000002
+        "avg_comment_sentiment": -0.018840000000000003
       },
       {
         "post": "Allah created whale milk with about 50% fat content; because it is so dense, it doesn’t mix with water, allowing the baby whale to feed easily even in the open sea. Indeed, Allah is the Most Wise in His creation.",
@@ -4040,9 +4040,9 @@
           -0.3732,
           0.0,
           0.0,
-          0.0
+          -0.0522
         ],
-        "avg_comment_sentiment": 0.23145714285714286
+        "avg_comment_sentiment": 0.224
       },
       {
         "post": "Gender equality will never make sense to me until I see women working here too",
@@ -4057,13 +4057,13 @@
         "sentiment": 0.0,
         "comment_sentiments": [
           0.0,
-          0.0,
+          -0.0484,
           0.5848,
           0.0,
           -0.7506,
           -0.4891
         ],
-        "avg_comment_sentiment": -0.10915000000000001
+        "avg_comment_sentiment": -0.11721666666666668
       },
       {
         "post": "This 2023 election has taught me a lot, and it will linger a long time in my mind. One is the use of the media to indirectly control the narrative and the mind of the electorates without letting much out until many cannot think for themselves.",
@@ -4087,24 +4087,24 @@
         ],
         "sentiment": 0.0,
         "comment_sentiments": [
-          -0.1027,
+          -0.2249,
           -0.296,
-          -0.6124,
+          -0.5867,
           0.6598,
           -0.4497,
           0.6379,
           -0.4019,
-          -0.1027,
+          -0.0047,
           0.3971,
           0.0,
-          0.7543,
+          0.5788,
           0.3489,
           0.0,
           0.5194,
           -0.25,
           0.763
         ],
-        "avg_comment_sentiment": 0.1165625
+        "avg_comment_sentiment": 0.1056875
       },
       {
         "post": "Seyi, I love me a clever-by-half man. A man who will instead of walking straight to pick a stone on the ground would prefer to run around in circles waiting for another to show him the stone that's in his full glare all along.\nSeyi Law, did you campaign for your preferred",
@@ -4115,7 +4115,7 @@
           "You actually made a good choice",
           "It’s nice you made your choice and stood for it. Others can get courage from this act of yours, when they are also bullied"
         ],
-        "sentiment": 0.7269,
+        "sentiment": 0.3422,
         "comment_sentiments": [
           -0.0772,
           0.8042,
@@ -4139,14 +4139,14 @@
         "sentiment": 0.0,
         "comment_sentiments": [
           0.0,
-          0.0,
-          0.2263,
+          -0.0522,
+          0.3271,
           -0.4946,
           0.0,
           -0.4184,
-          -0.6908
+          -0.6831
         ],
-        "avg_comment_sentiment": -0.19678571428571429
+        "avg_comment_sentiment": -0.18874285714285713
       },
       {
         "post": "Somebody on this app said Tinubu is trying to steal his way to power, and I almost commented, \"But you stole your wife's achievements in the real estate business as yours.\" I am just quoting my thought o. Ehen! \n\nWhat's good this morning, my people?",
@@ -4169,27 +4169,27 @@
           "Odeseyi nie. Oponu omo eran. You said marriage and not politics. You just casted how divided your marriage is. If there’s no unity in your home don’t feel jealous for others. Fix your marriage to know the meaning of becoming 1.",
           "Good you've acknowledge that Tinubu want to steal himself to power, now to you Tinubu is a thief...\n\n...your argument is it shouldn't have come from the person that said he's a thief."
         ],
-        "sentiment": 0.4664,
+        "sentiment": 0.4867,
         "comment_sentiments": [
           0.7506,
           0.1779,
           0.4585,
           0.0,
-          0.2023,
-          -0.2148,
-          -0.3703,
+          0.4655,
+          -0.3682,
+          0.1768,
           0.0,
           0.2023,
           0.0,
-          0.0859,
+          -0.0019,
           0.6189,
           -0.6619,
-          0.6124,
+          0.2017,
           -0.7089,
-          -0.6369,
+          -0.5167,
           -0.8519
         ],
-        "avg_comment_sentiment": -0.019758823529411756
+        "avg_comment_sentiment": -0.003370588235294116
       },
       {
         "post": "I mentioned living through Tinubu's tenure as governor and witnessing his achievements. Somebody who finished secondary school in 2008 is asking me in this same Lagos. I just ignored him because why do I have to campaign after an election we have already won.",
@@ -4221,32 +4221,32 @@
         ],
         "sentiment": 0.34,
         "comment_sentiments": [
-          -0.1363,
-          -0.4939,
+          -0.0101,
+          -0.3521,
           -0.4291,
           0.0,
           0.0,
           -0.0572,
           0.7506,
-          0.3291,
+          0.5638,
           0.4118,
           0.0,
-          0.5705,
+          0.5881,
           -0.296,
-          -0.4767,
-          -0.2285,
+          -0.3831,
+          -0.1108,
           0.128,
           -0.4939,
           0.7504,
-          0.7579,
+          0.716,
           -0.2584,
-          -0.5719,
-          0.34,
-          0.1779,
-          0.5267,
+          -0.6181,
+          0.1712,
+          -0.0524,
+          0.0783,
           0.1783
         ],
-        "avg_comment_sentiment": 0.061637500000000005
+        "avg_comment_sentiment": 0.0531375
       },
       {
         "post": "If some people can boldly say what I said here, I will vote for their candidate. My name is SEYILAW, and I am proudly supporting ASIWAJU BOLA AHMED TINUBU.  \nhttps://\nx.com/PeterPsquare/s\n/PeterPsquare/status/1627798242879578112\n…",
@@ -4271,11 +4271,11 @@
           "Bro you came late... We've ran out of giving clout... We have made many corny people famous. Why did you wait this long... Carry your 1 vote dey go... ",
           "You Cannot Liberate A Slave Who Has Found Comfort in his Captivity"
         ],
-        "sentiment": 0.8402,
+        "sentiment": 0.8433,
         "comment_sentiments": [
           0.0,
           0.0,
-          0.4404,
+          0.5807,
           -0.2263,
           0.3612,
           0.6908,
@@ -4284,16 +4284,16 @@
           -0.1477,
           0.1685,
           0.8402,
-          0.2973,
-          0.3954,
-          -0.3182,
+          0.0914,
+          0.7465,
+          -0.3011,
           0.0,
           -0.8949,
           0.7003,
-          0.34,
+          0.4945,
           0.3612
         ],
-        "avg_comment_sentiment": 0.18051052631578948
+        "avg_comment_sentiment": 0.2045684210526316
       },
       {
         "post": "Fresh from your WhatsApp group on a “Sunday” like this, I guess..\n\nYou all have been sharing this very message since.  \n\nYou can do better than this, Mr. Sunday",
@@ -4322,25 +4322,25 @@
         "comment_sentiments": [
           0.0258,
           0.0,
-          -0.09,
+          -0.0604,
           0.9408,
           -0.0258,
           -0.5562,
           -0.7227,
           0.7178,
-          0.91,
-          -0.5661,
-          0.5093,
+          0.9155,
+          -0.3926,
+          0.5738,
           0.8519,
-          0.3818,
+          0.4555,
           0.0,
           -0.0258,
-          -0.0626,
+          0.2086,
           -0.8264,
           0.0,
-          0.8516
+          0.6811
         ],
-        "avg_comment_sentiment": 0.12175789473684209
+        "avg_comment_sentiment": 0.14531052631578947
       },
       {
         "post": "If some people can boldly say what I said here, I will vote for their candidate. My name is SEYILAW, and I am proudly supporting ASIWAJU BOLA AHMED TINUBU.  \nhttps://\nx.com/PeterPsquare/s\n/PeterPsquare/status/1627798242879578112\n…",
@@ -4365,11 +4365,11 @@
           "Bro you came late... We've ran out of giving clout... We have made many corny people famous. Why did you wait this long... Carry your 1 vote dey go... ",
           "You Cannot Liberate A Slave Who Has Found Comfort in his Captivity"
         ],
-        "sentiment": 0.8402,
+        "sentiment": 0.8433,
         "comment_sentiments": [
           0.0,
           0.0,
-          0.4404,
+          0.5807,
           -0.2263,
           0.3612,
           0.6908,
@@ -4378,16 +4378,16 @@
           -0.1477,
           0.1685,
           0.8402,
-          0.2973,
-          -0.3182,
+          0.0914,
+          -0.3011,
           0.0,
-          0.3954,
+          0.7465,
           -0.8949,
           0.7003,
-          0.34,
+          0.4945,
           0.3612
         ],
-        "avg_comment_sentiment": 0.18051052631578948
+        "avg_comment_sentiment": 0.2045684210526316
       },
       {
         "post": "One, I didn't support APC into 2015.\n2. I supported Tinubu, Sanwoolu, just as I supported Alex Otti in Abia State, Adeleke in Osun, and Seyi Makinde in Oyo.\n3. The fact that some people did it doesn't make it right. I condemned it then, and I am still condemning now. Some of the APC guys blocked me then because I was critical of Buhari.\n4. Bullying is not bantering. It hurts and kills people, too.",
@@ -4404,21 +4404,21 @@
           "As you talk SEYI MAKINDE like this, my mind rest for you.  Gbayi \n@seyilaw1\n ",
           "Oga you never supported Alex otti nor Seyi please stop defending yourself"
         ],
-        "sentiment": -0.8691,
+        "sentiment": -0.8666,
         "comment_sentiments": [
-          -0.1779,
-          -0.8691,
-          -0.9179,
+          -0.0777,
+          -0.8666,
+          -0.9209,
           0.0,
-          0.4588,
-          0.1695,
-          -0.2406,
-          -0.296,
-          -0.1192,
+          0.4416,
+          -0.4054,
+          0.46,
+          -0.4072,
+          -0.2276,
           0.3612,
           -0.2584
         ],
-        "avg_comment_sentiment": -0.17178181818181817
+        "avg_comment_sentiment": -0.17281818181818182
       },
       {
         "post": "Am I supporting Buhari that his administration will affect my children? You people are too stupid, you think you have the spiritual empowerment to curse me. If I use ASE follow you talk you go run mad instantly. Asiere",
@@ -4434,20 +4434,20 @@
           "When a party performs poorly, the best way to make them learn is by voting them out. Which part of it do you not understand?",
           "Amen to the prayers. The grace of God Almighty and mercy shall work for Tinubu"
         ],
-        "sentiment": -0.802,
+        "sentiment": -0.7977,
         "comment_sentiments": [
-          -0.802,
+          -0.7977,
           0.0,
           0.6908,
           -0.9304,
           0.5106,
           0.1027,
-          0.0,
+          -0.113,
           -0.5052,
           0.7845,
           0.7506
         ],
-        "avg_comment_sentiment": 0.060160000000000005
+        "avg_comment_sentiment": 0.049290000000000014
       },
       {
         "post": "Campaign DG ke? I will protest that one with Obidients o.",
@@ -4473,20 +4473,20 @@
           0.0,
           0.0,
           -0.0258,
-          -0.0626,
+          0.2086,
           -0.8264,
           0.0,
-          0.8516,
+          0.6811,
           -0.1531,
           0.296,
           0.0,
           0.296,
           0.0,
-          0.6372,
+          0.519,
           0.0,
           0.7184
         ],
-        "avg_comment_sentiment": 0.11542000000000001
+        "avg_comment_sentiment": 0.11425333333333333
       },
       {
         "post": "Happy Birthday, Mr. President,\n\nAs you mark another year, Nigerians reflect on a presidency whose impact is now impossible to ignore.\n\nUnder your watch, fuel prices have risen by nearly 500%, turning basic transportation into a daily calculation of survival. \n\nUnder your",
@@ -4507,11 +4507,11 @@
         "sentiment": 0.296,
         "comment_sentiments": [
           0.0,
-          0.6372,
+          0.519,
           0.0,
           0.7184,
           0.0,
-          -0.3182,
+          -0.4681,
           0.0,
           -0.1655,
           -0.9334,
@@ -4519,7 +4519,7 @@
           0.7506,
           -0.6523
         ],
-        "avg_comment_sentiment": 0.0030666666666666737
+        "avg_comment_sentiment": -0.019274999999999994
       },
       {
         "post": "I mentioned living through Tinubu's tenure as governor and witnessing his achievements. Somebody who finished secondary school in 2008 is asking me in this same Lagos. I just ignored him because why do I have to campaign after an election we have already won.",
@@ -4542,23 +4542,23 @@
         ],
         "sentiment": 0.34,
         "comment_sentiments": [
-          -0.1363,
-          -0.4939,
-          -0.7351,
+          -0.0101,
+          -0.3521,
+          -0.7677,
           -0.7531,
-          -0.8759,
+          -0.7899,
           0.0,
           0.0,
           0.0,
           0.0,
-          -0.5216,
+          -0.4678,
           0.128,
           -0.1531,
-          0.2462,
+          0.3187,
           0.0,
           0.7377
         ],
-        "avg_comment_sentiment": -0.17047333333333334
+        "avg_comment_sentiment": -0.14062666666666665
       },
       {
         "post": "This 2023 election has taught me a lot, and it will linger a long time in my mind. One is the use of the media to indirectly control the narrative and the mind of the electorates without letting much out until many cannot think for themselves.",
@@ -4577,7 +4577,7 @@
         ],
         "sentiment": 0.0,
         "comment_sentiments": [
-          -0.9895,
+          -0.9897,
           -0.5574,
           0.3964,
           -0.5661,
@@ -4589,7 +4589,7 @@
           0.0,
           0.0
         ],
-        "avg_comment_sentiment": -0.2341909090909091
+        "avg_comment_sentiment": -0.2342090909090909
       }
     ]
   }

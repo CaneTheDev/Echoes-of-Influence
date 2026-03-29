@@ -17,22 +17,34 @@ class NigerianSentimentAnalyzer:
         self.analyzer = SentimentIntensityAnalyzer()
         
     def load_lexicon(self):
-        """Load and apply Nigerian political lexicon to VADER"""
+        """Load and apply Nigerian political lexicon to VADER by analyzing definitions"""
         print(f"Loading Nigerian lexicon from {self.lexicon_path}...")
         with open(self.lexicon_path, 'r', encoding='utf-8') as f:
             lexicon_data = json.load(f)
         
-        # Convert lexicon format to VADER format
-        naija_lexicon = {}
+        # Store the raw lexicon for lookup during analysis
+        self.naija_dictionary = {}
         for entry in lexicon_data:
-            term = entry.get('term', '').lower()
-            valence = entry.get('valence', 0.0)
-            if term:
-                naija_lexicon[term] = valence
+            word = entry.get('word', '').lower()
+            definition = entry.get('definition', '')
+            if word and definition:
+                self.naija_dictionary[word] = definition
         
-        # Update VADER's internal lexicon
+        # Generate sentiment scores by analyzing the definitions themselves
+        naija_lexicon = {}
+        for word, definition in self.naija_dictionary.items():
+            # Use VADER to analyze the sentiment of the definition
+            definition_sentiment = self.analyzer.polarity_scores(definition)
+            valence = definition_sentiment['compound']
+            
+            # Only add words with non-neutral sentiment to avoid diluting the lexicon
+            if abs(valence) > 0.05:  # threshold for non-neutral
+                naija_lexicon[word] = valence
+        
+        # Update VADER's internal lexicon with Nigerian words
         self.analyzer.lexicon.update(naija_lexicon)
-        print(f"Loaded {len(naija_lexicon)} Nigerian political terms")
+        print(f"Loaded {len(self.naija_dictionary)} Nigerian terms")
+        print(f"Added {len(naija_lexicon)} terms with sentiment scores to VADER")
         
     def load_data(self):
         """Load cleaned nested JSON data"""
