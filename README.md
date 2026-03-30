@@ -34,7 +34,7 @@ Here's where it gets interesting. Standard sentiment analysis tools are built fo
 - **"Idan"** (meaning "champion" or "boss")
 - **"Abeg"** (meaning "please")
 
-To help the computer understand these words, we downloaded a **Nigerian Pidgin English dictionary** - a comprehensive collection of Nigerian slang terms and their definitions. This dictionary contains over 1,852 Nigerian words and phrases with their meanings.
+To help the computer understand these words, we downloaded a **Nigerian Pidgin English dictionary from [NaijaLingo.com](http://naijalingo.com/)** - a comprehensive online resource for learning Nigerian Pidgin English. This dictionary contains over 1,852 Nigerian words and phrases with their meanings.
 
 However, we discovered a critical challenge: the sentiment analysis tool (VADER) requires numerical scores from -4 (very negative) to +4 (very positive) for each word, but our dictionary only had definitions.
 
@@ -163,20 +163,34 @@ We call this the **Engulfment Score**:
 
 ### Phase 3: Sentiment Analysis (`analysis/` folder)
 
-**What we did:** Analyzed the emotional tone of every comment
+**What we did:** Analyzed the emotional tone of every comment using a fully custom Python implementation
+
+**Custom Libraries Used:**
+- `json` - For loading and parsing Nigerian lexicon and election data
+- `pandas` - For organizing and analyzing engulfment metrics
+- `vaderSentiment` - Base sentiment analysis engine (enhanced with Nigerian lexicon)
+- `pathlib` - For file path management
 
 **How it works:**
-1. Load the Nigerian lexicon into VADER
+1. Load the Nigerian lexicon from NaijaLingo.com into VADER
 2. For each comment, VADER:
    - Breaks it into words
-   - Looks up each word's emotional value
+   - Looks up each word's emotional value (including Nigerian Pidgin terms)
    - Considers context (negations, intensifiers)
    - Calculates a compound score (-1 to +1)
 3. Classify as positive (≥0.05), negative (≤-0.05), or neutral
 
+**Custom Implementation Details:**
+The entire analysis pipeline is built from scratch in `analyze_sentiment.py`:
+- Custom `NigerianSentimentAnalyzer` class that extends VADER with Nigerian context
+- Definition-based sentiment scoring for Nigerian Pidgin words
+- Nested JSON traversal (Influencer → Posts → Comments)
+- Engulfment score calculation algorithm
+- Statistical aggregation and reporting
+
 **Files:**
-- `analyze_sentiment.py` - The sentiment analysis program
-- `naija_lexicon.json` - Copy of the Nigerian dictionary
+- `analyze_sentiment.py` - The custom sentiment analysis program (fully implemented from scratch)
+- `naija_lexicon.json` - Nigerian dictionary from NaijaLingo.com
 - `complete_election_data_cleaned.json` - The cleaned data
 - `analyzed_complete_data.json` - Data with sentiment scores added
 - `academic_research_report_final.json` - Complete results and statistics
@@ -202,7 +216,7 @@ This means people responded more positively than the influencer's tone, suggesti
 
 ### What is the Lexicon?
 
-The lexicon is a comprehensive dictionary of Nigerian Pidgin English - a collection of over 1,000 Nigerian slang terms, phrases, and their definitions. For example:
+The lexicon is a comprehensive dictionary of Nigerian Pidgin English - a collection of over 1,000 Nigerian slang terms, phrases, and their definitions downloaded from **[NaijaLingo.com](http://naijalingo.com/)**, a resource for Nigerian Pidgin English language learning. For example:
 
 | Word | Definition |
 |------|------------|
@@ -215,9 +229,10 @@ The lexicon is a comprehensive dictionary of Nigerian Pidgin English - a collect
 
 ### How We Obtained It
 
-1. **Source:** We downloaded a publicly available Nigerian Pidgin English dictionary
-2. **Format:** The dictionary contains words, their definitions, and alphabetical categorization
-3. **Size:** Over 1,000 terms covering everyday Nigerian slang and expressions
+1. **Source:** [NaijaLingo.com](http://naijalingo.com/) - A comprehensive online resource for learning Nigerian Pidgin English
+2. **Method:** Downloaded the complete dictionary of Nigerian words and their definitions from the website
+3. **Format:** The dictionary contains words, their definitions, and alphabetical categorization
+4. **Size:** Over 1,852 terms covering everyday Nigerian slang and expressions
 
 ### How It Works with Sentiment Analysis
 

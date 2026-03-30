@@ -33,10 +33,18 @@ This study quantifies the influence of political social media influencers on pub
 ### 2.2 Sentiment Analysis
 
 **Tool:** VADER (Valence Aware Dictionary and sEntiment Reasoner)  
-**Enhancement:** Definition-based sentiment scoring with Nigerian Pidgin English lexicon
+**Enhancement:** Definition-based sentiment scoring with Nigerian Pidgin English lexicon from **[NaijaLingo.com](http://naijalingo.com/)**
+
+**Custom Python Implementation:**
+
+The analysis uses a fully custom Python script (`analyze_sentiment.py`) with the following libraries:
+- `json` - For loading and parsing Nigerian lexicon and election data
+- `pandas` - For organizing and analyzing engulfment metrics
+- `vaderSentiment` - Base sentiment analysis engine (enhanced with Nigerian lexicon)
+- `pathlib` - For file path management
 
 **Lexicon Integration Method:**
-1. Load 1,852 Nigerian Pidgin terms with definitions
+1. Load 1,852 Nigerian Pidgin terms with definitions from NaijaLingo.com
 2. Analyze each definition's sentiment using VADER
 3. Extract sentiment scores from definitions (844 non-neutral terms)
 4. Add scored Nigerian words to VADER's internal lexicon
@@ -188,11 +196,18 @@ Academic Report Generation (JSON)
 
 **Input Files:**
 - `complete_election_data_cleaned.json` - Cleaned nested data structure
-- `naija_lexicon.json` - Nigerian Pidgin English dictionary
+- `naija_lexicon.json` - Nigerian Pidgin English dictionary from [NaijaLingo.com](http://naijalingo.com/)
 
 **Processing Script:**
-- `analyze_sentiment.py` - Main analysis pipeline
+- `analyze_sentiment.py` - Custom sentiment analysis pipeline with Nigerian lexicon integration
 - `generate_academic_report.py` - Report generation script
+
+**Custom Implementation Features:**
+- Custom `NigerianSentimentAnalyzer` class extending VADER
+- Definition-based sentiment scoring for Nigerian Pidgin words
+- Nested JSON traversal (Influencer → Posts → Comments)
+- Engulfment score calculation algorithm
+- Statistical aggregation and reporting
 
 **Output Files:**
 - `analyzed_complete_data.json` - Data with sentiment scores

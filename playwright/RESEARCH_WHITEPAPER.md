@@ -323,7 +323,7 @@ python merge_and_clean_all.py
 - `merge_and_clean_all.py` - Data merging and cleaning
 
 **Data:**
-- `naija_lexicon_20260328_201946.json` - Nigerian political lexicon
+- `naija_lexicon_20260328_201946.json` - Nigerian Pidgin English dictionary from [NaijaLingo.com](http://naijalingo.com/)
 - `complete_election_data_cleaned.json` - Final cleaned dataset (not included in repo due to size)
 
 **Documentation:**

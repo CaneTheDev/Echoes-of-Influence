@@ -80,12 +80,20 @@ The data points collected are distributed unevenly across candidates:
 
 ### 4.1 Lexicon Integration
 
-The sentiment analysis was enhanced with a Nigerian Pidgin English lexicon containing:
+The sentiment analysis was enhanced with a Nigerian Pidgin English lexicon downloaded from **[NaijaLingo.com](http://naijalingo.com/)**, a comprehensive online resource for learning Nigerian Pidgin English. The lexicon contains:
 - **1,852 total Nigerian Pidgin terms** with definitions
 - **844 terms with sentiment scores** (non-neutral terms)
 - Sentiment scores derived by analyzing the definitions themselves using VADER
 
 ### 4.2 Technical Implementation
+
+**Custom Python Analysis Pipeline:**
+
+The entire sentiment analysis is implemented using a custom Python script (`analyze_sentiment.py`) with the following libraries:
+- `json` - For loading and parsing Nigerian lexicon and election data
+- `pandas` - For organizing and analyzing engulfment metrics
+- `vaderSentiment` - Base sentiment analysis engine (enhanced with Nigerian lexicon)
+- `pathlib` - For file path management
 
 The definition-based scoring method works as follows:
 1. Each Nigerian word's definition is analyzed for sentiment
